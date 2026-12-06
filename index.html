@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en" data-mode="dark" data-pal="aurora">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ChartCheck by SYNOVA | A visual task factory for testing AI</title>
+<meta name="description" content="ChartCheck generates fresh chart-reading tasks from a seed, verifies every answer twice, and grades multimodal AI automatically. Built for the Innodata AI Hackathon, Visual Task Factory track.">
+<meta name="theme-color" content="#07070d">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%237c5cff'/><stop offset='1' stop-color='%2322d3ee'/></linearGradient></defs><rect width='32' height='32' rx='9' fill='url(%23g)'/><rect x='8' y='15' width='4' height='9' rx='1.5' fill='white'/><rect x='14' y='9' width='4' height='15' rx='1.5' fill='white'/><rect x='20' y='12' width='4' height='12' rx='1.5' fill='white'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  /* set mode/palette before first paint so there is no flash */
+  (function () {
+    try {
+      var m = localStorage.getItem('cc-mode') || 'dark', p = localStorage.getItem('cc-pal') || 'aurora';
+      if (m === 'auto') m = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-mode', m); document.documentElement.setAttribute('data-pal', p);
+    } catch (e) {}
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('rm');
+  })();
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--a1)"/><stop offset="1" style="stop-color:var(--a2)"/></linearGradient></defs></svg>
+
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="gridbg" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-glow" id="glow" aria-hidden="true"></div>
+<div class="progress" id="progress"></div>
+<div class="tip" id="tip" role="status"></div>
+<div class="toast" id="toast" role="status"></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav glass" id="nav" aria-label="Main">
+  <a href="#top" class="logo"><b></b><span>ChartCheck</span></a>
+  <ul id="navlinks">
+    <li><a href="#lab">Lab</a></li>
+    <li><a href="#pipeline">Pipeline</a></li>
+    <li><a href="#play">Play</a></li>
+    <li><a href="#arena">Arena</a></li>
+    <li><a href="#findings">Findings</a></li>
+    <li><a href="#gallery">Samples</a></li>
+  </ul>
+  <div class="tools">
+    <button class="icon-btn" id="modeBtn" aria-label="Switch light or dark mode" title="Light / dark">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+    </button>
+    <button class="icon-btn" id="palBtn" aria-label="Choose colour theme" aria-expanded="false" title="Colour theme">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.9 1.8-1.8 0-1.4-1.2-1.6-1.2-2.8 0-1 .8-1.7 1.9-1.7H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3Z"/><circle cx="7.6" cy="11" r="1"/><circle cx="10.4" cy="7.2" r="1"/><circle cx="15" cy="7.4" r="1"/></svg>
+    </button>
+    <button class="icon-btn burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <div class="pal-pop glass" id="palPop">
+      <small>Mode</small>
+      <div class="mode-seg" id="modeSeg"><button data-m="dark">Dark</button><button data-m="light">Light</button><button data-m="auto">Auto</button></div>
+      <small>Colours</small>
+      <div class="row" id="palRow"><button class="dot" data-p="aurora" aria-label="Aurora"></button><button class="dot" data-p="sunset" aria-label="Sunset"></button><button class="dot" data-p="lagoon" aria-label="Lagoon"></button><button class="dot" data-p="candy" aria-label="Candy"></button></div>
+    </div>
+  </div>
+</nav>
+
+<main>
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="pill glass rv"><i>NEW</i> Visual Task Factory · Innodata AI Hackathon</div>
+      <h1 id="h1">
+        <span class="w" style="--i:0">Does</span> <span class="w" style="--i:1">your</span> <span class="w" style="--i:2">AI</span><br>
+        <span class="w it sw" style="--i:3">really</span> <span class="w" style="--i:4">see</span> <span class="w" style="--i:5">the</span> <span class="w it sw" style="--i:6">chart?</span>
+      </h1>
+      <p class="lead rv" style="--d:.5s">ChartCheck makes a brand-new chart and question from a single seed, works out the answer from the numbers (never from the picture), proves the picture matches, then grades any model automatically.</p>
+      <div class="cta rv" style="--d:.65s">
+        <a href="#lab" class="btn pri magnetic">Open the Lab <span aria-hidden="true">→</span></a>
+        <a href="#play" class="btn ghost magnetic">Beat the AI</a>
+      </div>
+      <div class="stats rv" style="--d:.8s" id="stats">
+        <div><b data-count="7">0</b><span>domains</span></div>
+        <div><b data-count="4">0</b><span>chart types</span></div>
+        <div><b data-count="3">0</b><span>difficulty tiers</span></div>
+        <div><b id="statMut" data-count="100" data-suffix="%">0</b><span>mutants caught</span></div>
+      </div>
+    </div>
+    <div style="position:relative">
+      <div class="float-tag glass t1">seed 2026 → same chart everywhere</div>
+      <div class="float-tag glass t2">answers verified twice</div>
+      <div class="hero-card glass spot rv rv-s" id="heroCard" style="--d:.3s">
+        <div class="hc-top"><span class="live" id="hcLabel">LIVE · BAR · EASY</span><span id="hcSeed">seed 2026</span></div>
+        <canvas id="heroCanvas" aria-label="A live generated chart"></canvas>
+        <div class="hc-q" id="hcQ"></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint"><span>SCROLL</span><i></i></div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="marq"></div></div>
+
+<!-- ============ STATEMENT ============ -->
+<section class="statement" id="how">
+  <div class="wrap">
+    <span class="eyebrow rv">Why this exists</span>
+    <p class="wl" id="wl" style="margin-top:22px"></p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow rv">What is different</span><h2 class="rv">Not another <em>hand-made</em> benchmark.</h2></div>
+    <div class="cmp">
+      <div class="col glass spot bad rv rv-l"><h3>Manual benchmarks</h3>
+        <ul>
+          <li><span><b>Frozen.</b> The same 500 images for years, so they leak into training data.</span></li>
+          <li><span><b>Answer from a person.</b> Labelling mistakes quietly become “model errors”.</span></li>
+          <li><span><b>Slow to grow.</b> Every new question costs human hours.</span></li>
+          <li><span><b>Hard to repeat.</b> Nobody can regenerate the exact set.</span></li>
+        </ul></div>
+      <div class="col glass spot good rv rv-r" style="--d:.1s"><h3>ChartCheck</h3>
+        <ul>
+          <li><span><b>Fresh every run.</b> A new seed is a new chart, so there is nothing to memorise.</span></li>
+          <li><span><b>Answer from the numbers.</b> Then recomputed another way, then read back from the pixels.</span></li>
+          <li><span><b>Infinite and tuneable.</b> Slide difficulty knobs: clutter, similar colours, truncated axes, no labels.</span></li>
+          <li><span><b>Same seed, same task</b> in Python, in your browser and in Docker. Regression-testable.</span></li>
+        </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PIPELINE (pinned) ============ -->
+<section class="pipe" id="pipeline" aria-label="How the pipeline works">
+  <div class="pipe-stage">
+    <div class="wrap pipe-grid">
+      <div>
+        <span class="eyebrow">Scroll through the factory</span>
+        <h2 style="font-size:clamp(34px,4.6vw,64px);margin:12px 0 22px">Six steps. <em class="grad">Zero</em> hand-made answers.</h2>
+        <ol class="steps" id="steps">
+          <span class="fill" id="stepFill"></span>
+          <li><span class="num">01</span><div><h4>Seed</h4><p>A tiny seeded random generator (mulberry32). The same seed gives the same numbers in Python and in your browser.</p></div></li>
+          <li><span class="num">02</span><div><h4>Spec</h4><p>Domain, labels, values, difficulty knobs and five questions are written as plain JSON. Answers come from the numbers.</p></div></li>
+          <li><span class="num">03</span><div><h4>Render</h4><p>The spec is drawn as a real chart image. Knobs make it harder: clutter, similar colours, truncated axis, no value labels.</p></div></li>
+          <li><span class="num">04</span><div><h4>Verify twice</h4><p>Answers are recomputed with a different code path, then values are read back from the drawn bars, lines and wedges. Any mismatch rejects the task.</p></div></li>
+          <li><span class="num">05</span><div><h4>Ask the model</h4><p>The model receives only the picture and the question, never the key. Any multimodal model plugs in.</p></div></li>
+          <li><span class="num">06</span><div><h4>Grade</h4><p>A deterministic grader compares the reply with the verified key. Labels, yes/no and numbers with a fair tolerance.</p></div></li>
+        </ol>
+      </div>
+      <div class="pv-stage glass spot" id="pvStage">
+        <div class="pv" data-s="0"><h5>01 · seed → numbers</h5><div class="seedbig grad" id="pvSeed">2026</div><div class="chips" id="pvChips"></div><p class="note">Every number below is drawn live by the same generator the Python pipeline uses.</p></div>
+        <div class="pv" data-s="1"><h5>02 · spec.json (excerpt)</h5><pre class="code" id="pvCode"></pre></div>
+        <div class="pv" data-s="2"><h5>03 · render</h5><div class="canvas-card" style="flex:1;min-height:0;display:grid;place-items:center"><canvas id="pvCanvas" style="width:100%;height:100%"></canvas></div></div>
+        <div class="pv" data-s="3"><h5>04 · verify twice</h5><div id="pvVerify" class="stack"></div><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn ghost sm" id="pvBreak">Break the answer key</button><button class="btn ghost sm" id="pvFix">Restore</button></div></div>
+        <div class="pv" data-s="4"><h5>05 · ask the model</h5><img class="thumb" id="pvThumb" alt="chart sent to the model"><div class="bubble me" id="pvPrompt"></div><div class="bubble type-cursor" id="pvReply"></div></div>
+        <div class="pv" data-s="5"><h5>06 · grade</h5><div id="pvGrade" class="stack"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LAB ============ -->
+<section id="lab">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow rv">The Lab</span><h2 class="rv">Make a chart. <em>Question it.</em></h2><p class="lead rv">Pick a type, set the difficulty, change the seed. Hover or touch the chart to highlight marks. Flip the knobs to see how the <em>same data</em> gets harder to read.</p></div>
+    <div class="lab-grid">
+      <div class="panel glass rv rv-l">
+        <div class="ctrl-row">
+          <div><span class="lbl">Chart</span><div class="seg" id="labType"></div></div>
+          <div><span class="lbl">Difficulty</span><div class="seg" id="labDiff"></div></div>
+        </div>
+        <div class="ctrl-row">
+          <div><span class="lbl">Seed</span><div class="seedbox"><button class="icon-btn" id="seedPrev" aria-label="Previous seed">‹</button><input type="number" id="seedIn" value="2026" min="0" max="4294967295"><button class="icon-btn" id="seedNext" aria-label="Next seed">›</button><button class="btn ghost sm magnetic" id="seedRnd">🎲 Random</button></div></div>
+        </div>
+        <span class="lbl">Knobs (same numbers, different picture)</span>
+        <div class="toggles" id="labKnobs"></div>
+        <div class="canvas-card"><canvas id="labCanvas" aria-label="Generated chart"></canvas></div>
+        <div class="badges" id="labBadges"></div>
+        <div class="ctrl-row" style="margin:14px 0 0"><button class="btn ghost sm" id="labModel">👁 What the model receives</button><button class="btn ghost sm" id="labReplay">↻ Replay animation</button></div>
+      </div>
+      <div class="rv rv-r">
+        <div class="panel glass">
+          <div class="mhead" style="margin-bottom:12px"><h3 style="font-size:28px">Five questions</h3><div style="display:flex;gap:8px"><button class="btn ghost sm" id="revealAll">Reveal all</button><button class="btn ghost sm" id="resetQ">Reset</button></div></div>
+          <div class="qlist" id="qlist"></div>
+        </div>
+        <details class="spec glass"><summary>Spec JSON &amp; reproduce in Python</summary>
+          <div style="padding:0 14px 12px"><div class="cmdline"><span id="reproCmd"></span><button class="btn ghost sm" data-copy-target="reproCmd">Copy</button></div></div>
+          <pre class="code" id="labJson"></pre></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLAY ============ -->
+<section id="play">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow rv">Beat the AI</span><h2 class="rv">Can <em class="grad">you</em> read it faster?</h2><p class="lead rv">Ten fresh charts. Every answer is checked by the same grader the models face. Pick a mode and see how you do.</p></div>
+    <div class="play-card glass rv rv-s" id="playCard">
+      <canvas class="confetti" id="confetti"></canvas>
+      <div id="playStart" class="start-screen">
+        <h3>Ready? <em class="grad">Pick a mode.</em></h3>
+        <p class="lead" style="margin-inline:auto">Charts get harder as you go. Hard rounds hide value labels and use similar colours.</p>
+        <div class="mode-cards" id="modeCards">
+          <button class="mode-card spot on" data-mode="zen"><b>🧘 Zen</b><span>No timer. Take your time and learn the tricks.</span></button>
+          <button class="mode-card spot" data-mode="blitz"><b>⚡ Blitz</b><span>20 seconds per chart. Faster answers score more.</span></button>
+          <button class="mode-card spot" data-mode="sudden"><b>💀 Sudden death</b><span>One mistake and it is over. How far can you go?</span></button>
+        </div>
+        <button class="btn pri magnetic" id="playGo">Start 10 rounds</button>
+      </div>
+      <div id="playGame" hidden>
+        <div class="hud"><div class="st">Round<b id="hudRound">1/10</b></div><div class="st">Score<b id="hudScore">0</b></div><div class="st">Streak<b id="hudStreak">0</b></div><div class="st" id="hudLevel">easy</div></div>
+        <div class="timer" id="timerWrap"><i id="timerBar"></i></div>
+        <div class="play-grid">
+          <div class="canvas-card"><canvas id="playCanvas" aria-label="Chart to read"></canvas></div>
+          <div><div class="play-q" id="playQ"></div><div id="playAns"></div><div class="note" id="playFb" style="margin-top:16px;min-height:44px"></div><button class="btn pri sm" id="playNext" hidden>Next chart →</button></div>
+        </div>
+      </div>
+      <div id="playEnd" class="end-screen" hidden>
+        <span class="eyebrow">Final score</span><div class="bigscore grad" id="endScore">0</div>
+        <p class="lead" id="endMsg" style="margin-inline:auto"></p>
+        <div class="bars" id="endBars"></div>
+        <div class="cta" style="justify-content:center;margin-top:26px"><button class="btn pri magnetic" id="playAgain">Play again</button><a class="btn ghost" href="#arena">Now test an AI →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ARENA ============ -->
+<section id="arena">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow rv">Model Arena</span><h2 class="rv">Put a model on <em>the spot.</em></h2><p class="lead rv">Charts are generated here in your browser, sent to the model as images, and every reply is graded against the verified key. No install, no server.</p></div>
+    <div class="arena-grid">
+      <div class="panel glass rv rv-l">
+        <div class="form-grid">
+          <label>Anthropic API key<input type="password" id="apiKey" placeholder="sk-ant-…" autocomplete="off" spellcheck="false"></label>
+          <label class="check" style="font-weight:600"><input type="checkbox" id="remember"> Remember the key in this browser only</label>
+          <div class="two">
+            <label>Model<input type="text" id="modelName" value="claude-sonnet-5-5" list="models" spellcheck="false"></label>
+            <label>Charts to test<select id="arenaN"><option value="4">4 charts · 20 questions</option><option value="8" selected>8 charts · 40 questions</option><option value="12">12 charts · 60 questions</option></select></label>
+          </div>
+          <div class="two">
+            <label>Difficulty<select id="arenaDiff"><option value="mixed" selected>Mixed</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select></label>
+            <label>Starting seed<input type="number" id="arenaSeed" value="5000"></label>
+          </div>
+          <datalist id="models"><option value="claude-sonnet-5-5"><option value="claude-opus-5-5"><option value="claude-haiku-5-5"></datalist>
+          <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn pri magnetic" id="arenaRun">Run on the model</button><button class="btn ghost" id="arenaFree">Free baseline (no key)</button><button class="btn ghost sm" id="arenaStop" hidden>Stop</button></div>
+          <p class="note"><b>Your key stays in this tab.</b> It is sent only to api.anthropic.com, never to us, and is not saved unless you tick the box. Each question is one API call; the 8-chart run makes 40 calls. For shared computers, use a temporary key.</p>
+        </div>
+      </div>
+      <div class="panel glass rv rv-r">
+        <div style="display:flex;gap:22px;align-items:center;flex-wrap:wrap">
+          <div class="ring"><svg viewBox="0 0 120 120"><circle class="bg" cx="60" cy="60" r="54"/><circle class="fg" id="arenaRing" cx="60" cy="60" r="54"/></svg><b id="arenaPct">–</b></div>
+          <div style="flex:1;min-width:200px"><span class="lbl">Live accuracy</span><div id="arenaStatus" style="font-weight:700;font-size:18px">Waiting to start</div><div class="progress-bar"><i id="arenaBar"></i></div><div class="note" id="arenaNote">Results appear as each reply is graded. When it finishes you can download the JSON and drop it into <code>results/</code>.</div></div>
+        </div>
+        <div class="scroll-y" style="margin-top:14px"><table class="tbl"><thead><tr><th>Chart</th><th>Question</th><th>Model</th><th>Key</th><th></th></tr></thead><tbody id="arenaBody"></tbody></table></div>
+        <div class="ctrl-row" style="margin:14px 0 0"><button class="btn ghost sm" id="dlJson" disabled>Download JSON</button><button class="btn ghost sm" id="dlCsv" disabled>Download CSV</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINDINGS ============ -->
+<section id="findings">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow rv">Findings</span><h2 class="rv">Where models <em class="grad">succeed</em> and struggle.</h2><p class="lead rv">Every result is sliced by difficulty, chart type, question type and the knobs that make charts harder. Baselines show the floor and the ceiling.</p></div>
+    <div class="pills rv" id="findPills"></div>
+    <div class="panel glass rv" id="findBody"></div>
+
+    <div class="sec-head" style="margin-top:clamp(60px,8vw,110px)"><span class="eyebrow rv">Validation evidence</span><h2 class="rv">We broke it <em>on purpose.</em></h2><p class="lead rv">Mutation testing: deliberately wrong answers, a buggy renderer and a corrupted key. The checks must catch every one, and must not reject harmless variations.</p></div>
+    <div class="mut-grid">
+      <div class="panel glass rv rv-l">
+        <div style="display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin-bottom:16px"><div class="ring"><svg viewBox="0 0 120 120"><circle class="bg" cx="60" cy="60" r="54"/><circle class="fg" id="mutRing" cx="60" cy="60" r="54"/></svg><b id="mutPct">–</b></div><div><span class="lbl">Mutation score</span><div id="mutSum" style="font-weight:800;font-size:20px"></div><div class="note">Includes “must accept” variants such as verbose answers and values on the tolerance edge.</div></div></div>
+        <div class="mlist stack" id="mutList"></div>
+      </div>
+      <div class="panel glass rv rv-r">
+        <h3 style="font-size:28px;margin-bottom:6px">Try breaking it</h3>
+        <p class="note" style="margin-bottom:12px">Inject a bug into the renderer or the answer key and watch the verifier reject the task. This runs live in your browser.</p>
+        <div class="seg" id="faultSeg" style="margin-bottom:14px"></div>
+        <div class="canvas-card" style="margin-bottom:12px"><canvas id="faultCanvas"></canvas></div>
+        <div class="term" id="faultTerm"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow rv">Sample task packages</span><h2 class="rv">Straight from the <em>Python pipeline.</em></h2><p class="lead rv">Real PNGs written by <code>python -m chartcheck generate</code>. Drag to browse. Click a chart for its questions and verified answers.</p></div>
+    <div class="gal rv" id="gal"></div>
+  </div>
+</section>
+
+<!-- ============ RUN ============ -->
+<section id="run" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow rv">Run it your way</span><h2 class="rv">Three ways, <em>same result.</em></h2></div>
+    <div class="run-grid">
+      <div class="run glass spot rv"><div class="ic">🌐</div><h3>In the browser</h3><p>Everything on this page works with no install: the Lab, Play mode and the Model Arena.</p><div class="cmdline"><span>open index.html</span></div></div>
+      <div class="run glass spot rv" style="--d:.1s"><div class="ic">⌨️</div><h3>Command line</h3><p>One command generates, verifies, baselines, mutation-tests and writes the report.</p><div class="cmdline"><span id="cmd1">python -m chartcheck demo</span><button class="btn ghost sm" data-copy-target="cmd1">Copy</button></div></div>
+      <div class="run glass spot rv" style="--d:.2s"><div class="ic">🐳</div><h3>Docker</h3><p>Judges can reproduce everything in a clean, standard container.</p><div class="cmdline"><span id="cmd2">docker build -t chartcheck . &amp;&amp; docker run --rm chartcheck</span><button class="btn ghost sm" data-copy-target="cmd2">Copy</button></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="eyebrow">Innodata AI Hackathon · Visual Task Factory</span>
+    <div class="big">SYNOVA</div>
+    <div class="meta"><span>Team SYNOVA · Team leader Sina Appu Kuttan</span><span>ChartCheck v1.0 · fresh charts, verified answers, honest grading.</span></div>
+  </div>
+</footer>
+
+<dialog id="sampleDlg"><div class="mbox glass"><div class="mhead"><h3 id="dlgTitle" style="font-size:30px"></h3><div style="display:flex;gap:8px"><button class="btn ghost sm" id="dlgShow">Show answers</button><button class="btn ghost sm" id="dlgClose">Close</button></div></div><img id="dlgImg" alt="sample chart"><div class="qlist" id="dlgQs" style="margin-top:14px"></div></div></dialog>
+<dialog id="modelDlg"><div class="mbox glass"><div class="mhead"><h3 style="font-size:28px">What the model receives</h3><button class="btn ghost sm" id="modelClose">Close</button></div><img id="modelImg" alt="paper style chart"><p class="note" style="margin-top:10px">A plain white 900×560 PNG, the same style the Python pipeline writes. The model never sees the question key, the knobs or the colours of this page.</p></div></dialog>
+
+<script src="data/data.js"></script>
+<script src="assets/core.js"></script>
+<script src="assets/charts.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
