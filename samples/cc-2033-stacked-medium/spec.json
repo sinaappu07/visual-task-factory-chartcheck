@@ -1,0 +1,149 @@
+{
+ "id": "cc-2033-stacked-medium",
+ "seed": 2033,
+ "chart_type": "stacked",
+ "difficulty": "medium",
+ "domain": "downloads",
+ "title": "Weekly app downloads",
+ "unit": "thousand",
+ "noun": "week",
+ "ordered": true,
+ "labels": [
+  "Wk 1",
+  "Wk 2",
+  "Wk 3",
+  "Wk 4",
+  "Wk 5",
+  "Wk 6"
+ ],
+ "series": [
+  {
+   "name": "2024",
+   "values": [
+    7,
+    8,
+    12,
+    8,
+    18,
+    18
+   ]
+  },
+  {
+   "name": "2025",
+   "values": [
+    28,
+    11,
+    11,
+    27,
+    9,
+    12
+   ]
+  },
+  {
+   "name": "2026",
+   "values": [
+    5,
+    12,
+    15,
+    30,
+    8,
+    3
+   ]
+  }
+ ],
+ "axis": {
+  "min": 0,
+  "max": 80,
+  "step": 10,
+  "truncated": false
+ },
+ "knobs": {
+  "n": 6,
+  "truncated_axis": false,
+  "value_labels": false,
+  "similar_colors": false,
+  "gridlines": true,
+  "rotate_labels": false
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "total_max",
+   "text": "Which week has the highest total (all segments combined)?",
+   "answer": "Wk 4",
+   "answer_type": "label",
+   "choices": [
+    "Wk 1",
+    "Wk 2",
+    "Wk 3",
+    "Wk 4",
+    "Wk 5",
+    "Wk 6"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "total_min",
+   "text": "Which week has the lowest total (all segments combined)?",
+   "answer": "Wk 2",
+   "answer_type": "label",
+   "choices": [
+    "Wk 1",
+    "Wk 2",
+    "Wk 3",
+    "Wk 4",
+    "Wk 5",
+    "Wk 6"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "segment_max",
+   "text": "In Wk 1, which segment is the largest?",
+   "answer": "2025",
+   "answer_type": "label",
+   "choices": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "tolerance": null,
+   "params": {
+    "cat": "Wk 1"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "segment_value",
+   "text": "What is the value of the 2026 segment for Wk 4? (in thousand)",
+   "answer": 30,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 3,
+   "params": {
+    "cat": "Wk 4",
+    "series": "2026"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "total_compare",
+   "text": "Is the total for Wk 1 higher than the total for Wk 5? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Wk 1",
+    "b": "Wk 5"
+   }
+  }
+ ]
+}

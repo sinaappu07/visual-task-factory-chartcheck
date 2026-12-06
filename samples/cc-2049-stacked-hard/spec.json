@@ -1,0 +1,161 @@
+{
+ "id": "cc-2049-stacked-hard",
+ "seed": 2049,
+ "chart_type": "stacked",
+ "difficulty": "hard",
+ "domain": "opd",
+ "title": "OPD patients by department",
+ "unit": "patients",
+ "noun": "department",
+ "ordered": false,
+ "labels": [
+  "Pediatrics",
+  "Dermatology",
+  "Radiology",
+  "Urology",
+  "Orthopedics",
+  "Cardiology",
+  "Gynecology",
+  "ENT"
+ ],
+ "series": [
+  {
+   "name": "2024",
+   "values": [
+    83,
+    33,
+    29,
+    13,
+    13,
+    22,
+    32,
+    32
+   ]
+  },
+  {
+   "name": "2025",
+   "values": [
+    72,
+    56,
+    24,
+    52,
+    58,
+    80,
+    39,
+    50
+   ]
+  },
+  {
+   "name": "2026",
+   "values": [
+    47,
+    41,
+    34,
+    77,
+    72,
+    53,
+    55,
+    56
+   ]
+  }
+ ],
+ "axis": {
+  "min": 0,
+  "max": 240,
+  "step": 20,
+  "truncated": false
+ },
+ "knobs": {
+  "n": 8,
+  "truncated_axis": false,
+  "value_labels": false,
+  "similar_colors": true,
+  "gridlines": false,
+  "rotate_labels": true
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "total_max",
+   "text": "Which department has the highest total (all segments combined)?",
+   "answer": "Pediatrics",
+   "answer_type": "label",
+   "choices": [
+    "Pediatrics",
+    "Dermatology",
+    "Radiology",
+    "Urology",
+    "Orthopedics",
+    "Cardiology",
+    "Gynecology",
+    "ENT"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "total_min",
+   "text": "Which department has the lowest total (all segments combined)?",
+   "answer": "Radiology",
+   "answer_type": "label",
+   "choices": [
+    "Pediatrics",
+    "Dermatology",
+    "Radiology",
+    "Urology",
+    "Orthopedics",
+    "Cardiology",
+    "Gynecology",
+    "ENT"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "segment_max",
+   "text": "In Urology, which segment is the largest?",
+   "answer": "2026",
+   "answer_type": "label",
+   "choices": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "tolerance": null,
+   "params": {
+    "cat": "Urology"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "segment_value",
+   "text": "What is the value of the 2026 segment for Radiology? (in patients)",
+   "answer": 34,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 7,
+   "params": {
+    "cat": "Radiology",
+    "series": "2026"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "total_compare",
+   "text": "Is the total for Orthopedics higher than the total for Urology? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Orthopedics",
+    "b": "Urology"
+   }
+  }
+ ]
+}

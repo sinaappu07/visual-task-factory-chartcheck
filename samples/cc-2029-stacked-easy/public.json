@@ -1,0 +1,59 @@
+{
+ "id": "cc-2029-stacked-easy",
+ "chart_type": "stacked",
+ "title": "Students enrolled by branch",
+ "unit": "students",
+ "axis_max": 150,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which branch has the highest total (all segments combined)?",
+   "answer_type": "label",
+   "choices": [
+    "Biotech",
+    "EE",
+    "Textile",
+    "CE",
+    "ECE"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which branch has the lowest total (all segments combined)?",
+   "answer_type": "label",
+   "choices": [
+    "Biotech",
+    "EE",
+    "Textile",
+    "CE",
+    "ECE"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "In CE, which segment is the largest?",
+   "answer_type": "label",
+   "choices": [
+    "Online",
+    "Retail",
+    "Wholesale"
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "What is the value of the Retail segment for CE? (in students)",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q5",
+   "text": "Is the total for Biotech higher than the total for ECE? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  }
+ ]
+}

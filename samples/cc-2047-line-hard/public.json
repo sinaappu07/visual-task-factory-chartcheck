@@ -1,0 +1,81 @@
+{
+ "id": "cc-2047-line-hard",
+ "chart_type": "line",
+ "title": "Monthly sales",
+ "unit": "Rs lakh",
+ "axis_max": 110,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which month has the highest value?",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which month has the lowest value?",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What is the approximate value for Oct? (in Rs lakh)",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q4",
+   "text": "Is Jun higher than Sep? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "Between which two consecutive months is the biggest increase? Answer like 'A to B'.",
+   "answer_type": "label",
+   "choices": [
+    "Jan to Feb",
+    "Feb to Mar",
+    "Mar to Apr",
+    "Apr to May",
+    "May to Jun",
+    "Jun to Jul",
+    "Jul to Aug",
+    "Aug to Sep",
+    "Sep to Oct",
+    "Oct to Nov",
+    "Nov to Dec"
+   ]
+  }
+ ]
+}

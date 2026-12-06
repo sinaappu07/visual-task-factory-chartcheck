@@ -1,0 +1,75 @@
+[
+ {
+  "id": "q1",
+  "type": "max",
+  "answer": "May",
+  "answer_type": "label",
+  "choices": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q2",
+  "type": "min",
+  "answer": "Feb",
+  "answer_type": "label",
+  "choices": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q3",
+  "type": "value",
+  "answer": 83,
+  "answer_type": "number",
+  "choices": null,
+  "tolerance": 5,
+  "params": {
+   "label": "May"
+  }
+ },
+ {
+  "id": "q4",
+  "type": "compare",
+  "answer": "yes",
+  "answer_type": "bool",
+  "choices": [
+   "yes",
+   "no"
+  ],
+  "tolerance": null,
+  "params": {
+   "a": "May",
+   "b": "Mar"
+  }
+ },
+ {
+  "id": "q5",
+  "type": "trend",
+  "answer": "Apr to May",
+  "answer_type": "label",
+  "choices": [
+   "Jan to Feb",
+   "Feb to Mar",
+   "Mar to Apr",
+   "Apr to May",
+   "May to Jun"
+  ],
+  "tolerance": null,
+  "params": {}
+ }
+]

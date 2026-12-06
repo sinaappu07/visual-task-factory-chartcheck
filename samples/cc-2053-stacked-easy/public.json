@@ -1,0 +1,57 @@
+{
+ "id": "cc-2053-stacked-easy",
+ "chart_type": "stacked",
+ "title": "Students enrolled by branch",
+ "unit": "students",
+ "axis_max": 140,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which branch has the highest total (all segments combined)?",
+   "answer_type": "label",
+   "choices": [
+    "Biotech",
+    "EE",
+    "Mining",
+    "Chemical"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which branch has the lowest total (all segments combined)?",
+   "answer_type": "label",
+   "choices": [
+    "Biotech",
+    "EE",
+    "Mining",
+    "Chemical"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "In Chemical, which segment is the largest?",
+   "answer_type": "label",
+   "choices": [
+    "North",
+    "South",
+    "West"
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "What is the value of the South segment for Mining? (in students)",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q5",
+   "text": "Is the total for Mining higher than the total for EE? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  }
+ ]
+}

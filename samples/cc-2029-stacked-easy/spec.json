@@ -1,0 +1,143 @@
+{
+ "id": "cc-2029-stacked-easy",
+ "seed": 2029,
+ "chart_type": "stacked",
+ "difficulty": "easy",
+ "domain": "branch",
+ "title": "Students enrolled by branch",
+ "unit": "students",
+ "noun": "branch",
+ "ordered": false,
+ "labels": [
+  "Biotech",
+  "EE",
+  "Textile",
+  "CE",
+  "ECE"
+ ],
+ "series": [
+  {
+   "name": "Online",
+   "values": [
+    52,
+    26,
+    15,
+    20,
+    47
+   ]
+  },
+  {
+   "name": "Retail",
+   "values": [
+    39,
+    50,
+    49,
+    58,
+    29
+   ]
+  },
+  {
+   "name": "Wholesale",
+   "values": [
+    28,
+    31,
+    22,
+    56,
+    27
+   ]
+  }
+ ],
+ "axis": {
+  "min": 0,
+  "max": 150,
+  "step": 10,
+  "truncated": false
+ },
+ "knobs": {
+  "n": 5,
+  "truncated_axis": false,
+  "value_labels": true,
+  "similar_colors": false,
+  "gridlines": true,
+  "rotate_labels": false
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "total_max",
+   "text": "Which branch has the highest total (all segments combined)?",
+   "answer": "CE",
+   "answer_type": "label",
+   "choices": [
+    "Biotech",
+    "EE",
+    "Textile",
+    "CE",
+    "ECE"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "total_min",
+   "text": "Which branch has the lowest total (all segments combined)?",
+   "answer": "Textile",
+   "answer_type": "label",
+   "choices": [
+    "Biotech",
+    "EE",
+    "Textile",
+    "CE",
+    "ECE"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "segment_max",
+   "text": "In CE, which segment is the largest?",
+   "answer": "Retail",
+   "answer_type": "label",
+   "choices": [
+    "Online",
+    "Retail",
+    "Wholesale"
+   ],
+   "tolerance": null,
+   "params": {
+    "cat": "CE"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "segment_value",
+   "text": "What is the value of the Retail segment for CE? (in students)",
+   "answer": 58,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 5,
+   "params": {
+    "cat": "CE",
+    "series": "Retail"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "total_compare",
+   "text": "Is the total for Biotech higher than the total for ECE? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Biotech",
+    "b": "ECE"
+   }
+  }
+ ]
+}

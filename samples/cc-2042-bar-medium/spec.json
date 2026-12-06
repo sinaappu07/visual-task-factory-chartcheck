@@ -1,0 +1,127 @@
+{
+ "id": "cc-2042-bar-medium",
+ "seed": 2042,
+ "chart_type": "bar",
+ "difficulty": "medium",
+ "domain": "branch",
+ "title": "Students enrolled by branch",
+ "unit": "students",
+ "noun": "branch",
+ "ordered": false,
+ "labels": [
+  "EE",
+  "Aerospace",
+  "Biotech",
+  "Textile",
+  "Mining",
+  "AI&DS"
+ ],
+ "series": [
+  {
+   "name": "Students enrolled by branch",
+   "values": [
+    114,
+    53,
+    153,
+    70,
+    62,
+    164
+   ]
+  }
+ ],
+ "axis": {
+  "min": 0,
+  "max": 200,
+  "step": 20,
+  "truncated": false
+ },
+ "knobs": {
+  "n": 6,
+  "truncated_axis": false,
+  "value_labels": false,
+  "similar_colors": false,
+  "gridlines": true,
+  "rotate_labels": false
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which branch has the highest value?",
+   "answer": "AI&DS",
+   "answer_type": "label",
+   "choices": [
+    "EE",
+    "Aerospace",
+    "Biotech",
+    "Textile",
+    "Mining",
+    "AI&DS"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which branch has the lowest value?",
+   "answer": "Aerospace",
+   "answer_type": "label",
+   "choices": [
+    "EE",
+    "Aerospace",
+    "Biotech",
+    "Textile",
+    "Mining",
+    "AI&DS"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "value",
+   "text": "What is the approximate value for Textile? (in students)",
+   "answer": 70,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 10,
+   "params": {
+    "label": "Textile"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is Aerospace higher than Textile? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Aerospace",
+    "b": "Textile"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "second",
+   "text": "Which branch has the second-highest value?",
+   "answer": "Biotech",
+   "answer_type": "label",
+   "choices": [
+    "EE",
+    "Aerospace",
+    "Biotech",
+    "Textile",
+    "Mining",
+    "AI&DS"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}

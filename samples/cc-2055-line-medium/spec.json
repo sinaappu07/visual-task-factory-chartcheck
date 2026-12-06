@@ -1,0 +1,131 @@
+{
+ "id": "cc-2055-line-medium",
+ "seed": 2055,
+ "chart_type": "line",
+ "difficulty": "medium",
+ "domain": "rain",
+ "title": "Monthly rainfall",
+ "unit": "mm",
+ "noun": "month",
+ "ordered": true,
+ "labels": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul"
+ ],
+ "series": [
+  {
+   "name": "Monthly rainfall",
+   "values": [
+    58,
+    14,
+    214,
+    72,
+    290,
+    197,
+    52
+   ]
+  }
+ ],
+ "axis": {
+  "min": 10,
+  "max": 340,
+  "step": 20,
+  "truncated": true
+ },
+ "knobs": {
+  "n": 7,
+  "truncated_axis": true,
+  "value_labels": false,
+  "similar_colors": false,
+  "gridlines": true,
+  "rotate_labels": false
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which month has the highest value?",
+   "answer": "May",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which month has the lowest value?",
+   "answer": "Feb",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "value",
+   "text": "What is the approximate value for May? (in mm)",
+   "answer": 290,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 18,
+   "params": {
+    "label": "May"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is May higher than Jul? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "May",
+    "b": "Jul"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "trend",
+   "text": "Between which two consecutive months is the biggest increase? Answer like 'A to B'.",
+   "answer": "Apr to May",
+   "answer_type": "label",
+   "choices": [
+    "Jan to Feb",
+    "Feb to Mar",
+    "Mar to Apr",
+    "Apr to May",
+    "May to Jun",
+    "Jun to Jul"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}

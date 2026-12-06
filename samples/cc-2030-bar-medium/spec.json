@@ -1,0 +1,137 @@
+{
+ "id": "cc-2030-bar-medium",
+ "seed": 2030,
+ "chart_type": "bar",
+ "difficulty": "medium",
+ "domain": "downloads",
+ "title": "Weekly app downloads",
+ "unit": "thousand",
+ "noun": "week",
+ "ordered": true,
+ "labels": [
+  "Wk 1",
+  "Wk 2",
+  "Wk 3",
+  "Wk 4",
+  "Wk 5",
+  "Wk 6",
+  "Wk 7",
+  "Wk 8"
+ ],
+ "series": [
+  {
+   "name": "Weekly app downloads",
+   "values": [
+    52,
+    72,
+    24,
+    38,
+    65,
+    61,
+    69,
+    14
+   ]
+  }
+ ],
+ "axis": {
+  "min": 0,
+  "max": 80,
+  "step": 10,
+  "truncated": false
+ },
+ "knobs": {
+  "n": 8,
+  "truncated_axis": false,
+  "value_labels": false,
+  "similar_colors": false,
+  "gridlines": true,
+  "rotate_labels": false
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which week has the highest value?",
+   "answer": "Wk 2",
+   "answer_type": "label",
+   "choices": [
+    "Wk 1",
+    "Wk 2",
+    "Wk 3",
+    "Wk 4",
+    "Wk 5",
+    "Wk 6",
+    "Wk 7",
+    "Wk 8"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which week has the lowest value?",
+   "answer": "Wk 8",
+   "answer_type": "label",
+   "choices": [
+    "Wk 1",
+    "Wk 2",
+    "Wk 3",
+    "Wk 4",
+    "Wk 5",
+    "Wk 6",
+    "Wk 7",
+    "Wk 8"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "value",
+   "text": "What is the approximate value for Wk 1? (in thousand)",
+   "answer": 52,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 5,
+   "params": {
+    "label": "Wk 1"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is Wk 4 higher than Wk 6? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Wk 4",
+    "b": "Wk 6"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "second",
+   "text": "Which week has the second-highest value?",
+   "answer": "Wk 7",
+   "answer_type": "label",
+   "choices": [
+    "Wk 1",
+    "Wk 2",
+    "Wk 3",
+    "Wk 4",
+    "Wk 5",
+    "Wk 6",
+    "Wk 7",
+    "Wk 8"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}

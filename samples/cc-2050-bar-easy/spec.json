@@ -1,0 +1,117 @@
+{
+ "id": "cc-2050-bar-easy",
+ "seed": 2050,
+ "chart_type": "bar",
+ "difficulty": "easy",
+ "domain": "opd",
+ "title": "OPD patients by department",
+ "unit": "patients",
+ "noun": "department",
+ "ordered": false,
+ "labels": [
+  "Radiology",
+  "Urology",
+  "Gynecology",
+  "Orthopedics"
+ ],
+ "series": [
+  {
+   "name": "OPD patients by department",
+   "values": [
+    62,
+    126,
+    222,
+    211
+   ]
+  }
+ ],
+ "axis": {
+  "min": 0,
+  "max": 260,
+  "step": 20,
+  "truncated": false
+ },
+ "knobs": {
+  "n": 4,
+  "truncated_axis": false,
+  "value_labels": true,
+  "similar_colors": false,
+  "gridlines": true,
+  "rotate_labels": false
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which department has the highest value?",
+   "answer": "Gynecology",
+   "answer_type": "label",
+   "choices": [
+    "Radiology",
+    "Urology",
+    "Gynecology",
+    "Orthopedics"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which department has the lowest value?",
+   "answer": "Radiology",
+   "answer_type": "label",
+   "choices": [
+    "Radiology",
+    "Urology",
+    "Gynecology",
+    "Orthopedics"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "value",
+   "text": "What is the approximate value for Gynecology? (in patients)",
+   "answer": 222,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 14,
+   "params": {
+    "label": "Gynecology"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is Gynecology higher than Urology? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Gynecology",
+    "b": "Urology"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "second",
+   "text": "Which department has the second-highest value?",
+   "answer": "Orthopedics",
+   "answer_type": "label",
+   "choices": [
+    "Radiology",
+    "Urology",
+    "Gynecology",
+    "Orthopedics"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+[
+ {
+  "id": "q1",
+  "type": "max",
+  "answer": "Jun",
+  "answer_type": "label",
+  "choices": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q2",
+  "type": "min",
+  "answer": "Aug",
+  "answer_type": "label",
+  "choices": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q3",
+  "type": "value",
+  "answer": 314,
+  "answer_type": "number",
+  "choices": null,
+  "tolerance": 19,
+  "params": {
+   "label": "Jun"
+  }
+ },
+ {
+  "id": "q4",
+  "type": "compare",
+  "answer": "yes",
+  "answer_type": "bool",
+  "choices": [
+   "yes",
+   "no"
+  ],
+  "tolerance": null,
+  "params": {
+   "a": "Apr",
+   "b": "Aug"
+  }
+ },
+ {
+  "id": "q5",
+  "type": "second",
+  "answer": "May",
+  "answer_type": "label",
+  "choices": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec"
+  ],
+  "tolerance": null,
+  "params": {}
+ }
+]

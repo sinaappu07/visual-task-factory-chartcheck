@@ -1,0 +1,76 @@
+[
+ {
+  "id": "q1",
+  "type": "total_max",
+  "answer": "Wk 4",
+  "answer_type": "label",
+  "choices": [
+   "Wk 1",
+   "Wk 2",
+   "Wk 3",
+   "Wk 4",
+   "Wk 5",
+   "Wk 6"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q2",
+  "type": "total_min",
+  "answer": "Wk 2",
+  "answer_type": "label",
+  "choices": [
+   "Wk 1",
+   "Wk 2",
+   "Wk 3",
+   "Wk 4",
+   "Wk 5",
+   "Wk 6"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q3",
+  "type": "segment_max",
+  "answer": "2025",
+  "answer_type": "label",
+  "choices": [
+   "2024",
+   "2025",
+   "2026"
+  ],
+  "tolerance": null,
+  "params": {
+   "cat": "Wk 1"
+  }
+ },
+ {
+  "id": "q4",
+  "type": "segment_value",
+  "answer": 30,
+  "answer_type": "number",
+  "choices": null,
+  "tolerance": 3,
+  "params": {
+   "cat": "Wk 4",
+   "series": "2026"
+  }
+ },
+ {
+  "id": "q5",
+  "type": "total_compare",
+  "answer": "yes",
+  "answer_type": "bool",
+  "choices": [
+   "yes",
+   "no"
+  ],
+  "tolerance": null,
+  "params": {
+   "a": "Wk 1",
+   "b": "Wk 5"
+  }
+ }
+]

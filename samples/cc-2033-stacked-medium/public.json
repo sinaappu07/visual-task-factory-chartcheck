@@ -1,0 +1,61 @@
+{
+ "id": "cc-2033-stacked-medium",
+ "chart_type": "stacked",
+ "title": "Weekly app downloads",
+ "unit": "thousand",
+ "axis_max": 80,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which week has the highest total (all segments combined)?",
+   "answer_type": "label",
+   "choices": [
+    "Wk 1",
+    "Wk 2",
+    "Wk 3",
+    "Wk 4",
+    "Wk 5",
+    "Wk 6"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which week has the lowest total (all segments combined)?",
+   "answer_type": "label",
+   "choices": [
+    "Wk 1",
+    "Wk 2",
+    "Wk 3",
+    "Wk 4",
+    "Wk 5",
+    "Wk 6"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "In Wk 1, which segment is the largest?",
+   "answer_type": "label",
+   "choices": [
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "What is the value of the 2026 segment for Wk 4? (in thousand)",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q5",
+   "text": "Is the total for Wk 1 higher than the total for Wk 5? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  }
+ ]
+}

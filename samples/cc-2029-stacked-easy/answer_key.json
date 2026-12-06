@@ -1,0 +1,74 @@
+[
+ {
+  "id": "q1",
+  "type": "total_max",
+  "answer": "CE",
+  "answer_type": "label",
+  "choices": [
+   "Biotech",
+   "EE",
+   "Textile",
+   "CE",
+   "ECE"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q2",
+  "type": "total_min",
+  "answer": "Textile",
+  "answer_type": "label",
+  "choices": [
+   "Biotech",
+   "EE",
+   "Textile",
+   "CE",
+   "ECE"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q3",
+  "type": "segment_max",
+  "answer": "Retail",
+  "answer_type": "label",
+  "choices": [
+   "Online",
+   "Retail",
+   "Wholesale"
+  ],
+  "tolerance": null,
+  "params": {
+   "cat": "CE"
+  }
+ },
+ {
+  "id": "q4",
+  "type": "segment_value",
+  "answer": 58,
+  "answer_type": "number",
+  "choices": null,
+  "tolerance": 5,
+  "params": {
+   "cat": "CE",
+   "series": "Retail"
+  }
+ },
+ {
+  "id": "q5",
+  "type": "total_compare",
+  "answer": "yes",
+  "answer_type": "bool",
+  "choices": [
+   "yes",
+   "no"
+  ],
+  "tolerance": null,
+  "params": {
+   "a": "Biotech",
+   "b": "ECE"
+  }
+ }
+]

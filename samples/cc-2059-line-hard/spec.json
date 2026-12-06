@@ -1,0 +1,141 @@
+{
+ "id": "cc-2059-line-hard",
+ "seed": 2059,
+ "chart_type": "line",
+ "difficulty": "hard",
+ "domain": "overs",
+ "title": "Runs scored per over",
+ "unit": "runs",
+ "noun": "over",
+ "ordered": true,
+ "labels": [
+  "Over 1",
+  "Over 2",
+  "Over 3",
+  "Over 4",
+  "Over 5",
+  "Over 6",
+  "Over 7",
+  "Over 8",
+  "Over 9"
+ ],
+ "series": [
+  {
+   "name": "Runs scored per over",
+   "values": [
+    8,
+    2,
+    11,
+    16,
+    24,
+    10,
+    17,
+    6,
+    19
+   ]
+  }
+ ],
+ "axis": {
+  "min": 0,
+  "max": 30,
+  "step": 5,
+  "truncated": false
+ },
+ "knobs": {
+  "n": 9,
+  "truncated_axis": false,
+  "value_labels": false,
+  "similar_colors": true,
+  "gridlines": false,
+  "rotate_labels": true
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which over has the highest value?",
+   "answer": "Over 5",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4",
+    "Over 5",
+    "Over 6",
+    "Over 7",
+    "Over 8",
+    "Over 9"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which over has the lowest value?",
+   "answer": "Over 2",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4",
+    "Over 5",
+    "Over 6",
+    "Over 7",
+    "Over 8",
+    "Over 9"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "value",
+   "text": "What is the approximate value for Over 4? (in runs)",
+   "answer": 16,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 2,
+   "params": {
+    "label": "Over 4"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is Over 9 higher than Over 2? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Over 9",
+    "b": "Over 2"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "trend",
+   "text": "Between which two consecutive overs is the biggest increase? Answer like 'A to B'.",
+   "answer": "Over 8 to Over 9",
+   "answer_type": "label",
+   "choices": [
+    "Over 1 to Over 2",
+    "Over 2 to Over 3",
+    "Over 3 to Over 4",
+    "Over 4 to Over 5",
+    "Over 5 to Over 6",
+    "Over 6 to Over 7",
+    "Over 7 to Over 8",
+    "Over 8 to Over 9"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": "cc-2051-line-easy",
+ "seed": 2051,
+ "chart_type": "line",
+ "difficulty": "easy",
+ "domain": "overs",
+ "title": "Runs scored per over",
+ "unit": "runs",
+ "noun": "over",
+ "ordered": true,
+ "labels": [
+  "Over 1",
+  "Over 2",
+  "Over 3",
+  "Over 4"
+ ],
+ "series": [
+  {
+   "name": "Runs scored per over",
+   "values": [
+    11,
+    2,
+    17,
+    13
+   ]
+  }
+ ],
+ "axis": {
+  "min": 0,
+  "max": 20,
+  "step": 5,
+  "truncated": false
+ },
+ "knobs": {
+  "n": 4,
+  "truncated_axis": false,
+  "value_labels": true,
+  "similar_colors": false,
+  "gridlines": true,
+  "rotate_labels": false
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which over has the highest value?",
+   "answer": "Over 3",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which over has the lowest value?",
+   "answer": "Over 2",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "value",
+   "text": "What is the approximate value for Over 1? (in runs)",
+   "answer": 11,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 2,
+   "params": {
+    "label": "Over 1"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is Over 4 higher than Over 3? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Over 4",
+    "b": "Over 3"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "trend",
+   "text": "Between which two consecutive overs is the biggest increase? Answer like 'A to B'.",
+   "answer": "Over 2 to Over 3",
+   "answer_type": "label",
+   "choices": [
+    "Over 1 to Over 2",
+    "Over 2 to Over 3",
+    "Over 3 to Over 4"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}

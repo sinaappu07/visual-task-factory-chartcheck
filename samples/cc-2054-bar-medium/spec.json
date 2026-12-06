@@ -1,0 +1,132 @@
+{
+ "id": "cc-2054-bar-medium",
+ "seed": 2054,
+ "chart_type": "bar",
+ "difficulty": "medium",
+ "domain": "overs",
+ "title": "Runs scored per over",
+ "unit": "runs",
+ "noun": "over",
+ "ordered": true,
+ "labels": [
+  "Over 1",
+  "Over 2",
+  "Over 3",
+  "Over 4",
+  "Over 5",
+  "Over 6",
+  "Over 7"
+ ],
+ "series": [
+  {
+   "name": "Runs scored per over",
+   "values": [
+    23,
+    16,
+    20,
+    14,
+    13,
+    2,
+    5
+   ]
+  }
+ ],
+ "axis": {
+  "min": 0,
+  "max": 25,
+  "step": 5,
+  "truncated": false
+ },
+ "knobs": {
+  "n": 7,
+  "truncated_axis": false,
+  "value_labels": false,
+  "similar_colors": false,
+  "gridlines": true,
+  "rotate_labels": false
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which over has the highest value?",
+   "answer": "Over 1",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4",
+    "Over 5",
+    "Over 6",
+    "Over 7"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which over has the lowest value?",
+   "answer": "Over 6",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4",
+    "Over 5",
+    "Over 6",
+    "Over 7"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "value",
+   "text": "What is the approximate value for Over 1? (in runs)",
+   "answer": 23,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 2,
+   "params": {
+    "label": "Over 1"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is Over 1 higher than Over 5? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Over 1",
+    "b": "Over 5"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "second",
+   "text": "Which over has the second-highest value?",
+   "answer": "Over 3",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4",
+    "Over 5",
+    "Over 6",
+    "Over 7"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "id": "cc-2041-stacked-easy",
+ "seed": 2041,
+ "chart_type": "stacked",
+ "difficulty": "easy",
+ "domain": "sales",
+ "title": "Monthly sales",
+ "unit": "Rs lakh",
+ "noun": "month",
+ "ordered": true,
+ "labels": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May"
+ ],
+ "series": [
+  {
+   "name": "Online",
+   "values": [
+    21,
+    10,
+    14,
+    30,
+    26
+   ]
+  },
+  {
+   "name": "Retail",
+   "values": [
+    26,
+    31,
+    18,
+    23,
+    19
+   ]
+  },
+  {
+   "name": "Wholesale",
+   "values": [
+    9,
+    21,
+    22,
+    21,
+    12
+   ]
+  }
+ ],
+ "axis": {
+  "min": 0,
+  "max": 90,
+  "step": 10,
+  "truncated": false
+ },
+ "knobs": {
+  "n": 5,
+  "truncated_axis": false,
+  "value_labels": true,
+  "similar_colors": false,
+  "gridlines": true,
+  "rotate_labels": false
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "total_max",
+   "text": "Which month has the highest total (all segments combined)?",
+   "answer": "Apr",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "total_min",
+   "text": "Which month has the lowest total (all segments combined)?",
+   "answer": "Mar",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "segment_max",
+   "text": "In May, which segment is the largest?",
+   "answer": "Online",
+   "answer_type": "label",
+   "choices": [
+    "Online",
+    "Retail",
+    "Wholesale"
+   ],
+   "tolerance": null,
+   "params": {
+    "cat": "May"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "segment_value",
+   "text": "What is the value of the Online segment for Apr? (in Rs lakh)",
+   "answer": 30,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 3,
+   "params": {
+    "cat": "Apr",
+    "series": "Online"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "total_compare",
+   "text": "Is the total for Feb higher than the total for Apr? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Feb",
+    "b": "Apr"
+   }
+  }
+ ]
+}

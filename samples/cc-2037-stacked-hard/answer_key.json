@@ -1,0 +1,80 @@
+[
+ {
+  "id": "q1",
+  "type": "total_max",
+  "answer": "Chennai",
+  "answer_type": "label",
+  "choices": [
+   "Lucknow",
+   "Jaipur",
+   "Patna",
+   "Kolkata",
+   "Delhi",
+   "Surat",
+   "Bengaluru",
+   "Chennai"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q2",
+  "type": "total_min",
+  "answer": "Surat",
+  "answer_type": "label",
+  "choices": [
+   "Lucknow",
+   "Jaipur",
+   "Patna",
+   "Kolkata",
+   "Delhi",
+   "Surat",
+   "Bengaluru",
+   "Chennai"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q3",
+  "type": "segment_max",
+  "answer": "West",
+  "answer_type": "label",
+  "choices": [
+   "North",
+   "South",
+   "West"
+  ],
+  "tolerance": null,
+  "params": {
+   "cat": "Delhi"
+  }
+ },
+ {
+  "id": "q4",
+  "type": "segment_value",
+  "answer": 61,
+  "answer_type": "number",
+  "choices": null,
+  "tolerance": 9,
+  "params": {
+   "cat": "Kolkata",
+   "series": "West"
+  }
+ },
+ {
+  "id": "q5",
+  "type": "total_compare",
+  "answer": "yes",
+  "answer_type": "bool",
+  "choices": [
+   "yes",
+   "no"
+  ],
+  "tolerance": null,
+  "params": {
+   "a": "Chennai",
+   "b": "Surat"
+  }
+ }
+]

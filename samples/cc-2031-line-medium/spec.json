@@ -1,0 +1,126 @@
+{
+ "id": "cc-2031-line-medium",
+ "seed": 2031,
+ "chart_type": "line",
+ "difficulty": "medium",
+ "domain": "sales",
+ "title": "Monthly sales",
+ "unit": "Rs lakh",
+ "noun": "month",
+ "ordered": true,
+ "labels": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun"
+ ],
+ "series": [
+  {
+   "name": "Monthly sales",
+   "values": [
+    45,
+    22,
+    57,
+    33,
+    83,
+    78
+   ]
+  }
+ ],
+ "axis": {
+  "min": 15,
+  "max": 100,
+  "step": 10,
+  "truncated": true
+ },
+ "knobs": {
+  "n": 6,
+  "truncated_axis": true,
+  "value_labels": false,
+  "similar_colors": false,
+  "gridlines": true,
+  "rotate_labels": false
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which month has the highest value?",
+   "answer": "May",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which month has the lowest value?",
+   "answer": "Feb",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "value",
+   "text": "What is the approximate value for May? (in Rs lakh)",
+   "answer": 83,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 5,
+   "params": {
+    "label": "May"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is May higher than Mar? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "May",
+    "b": "Mar"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "trend",
+   "text": "Between which two consecutive months is the biggest increase? Answer like 'A to B'.",
+   "answer": "Apr to May",
+   "answer_type": "label",
+   "choices": [
+    "Jan to Feb",
+    "Feb to Mar",
+    "Mar to Apr",
+    "Apr to May",
+    "May to Jun"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}

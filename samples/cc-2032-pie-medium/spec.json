@@ -1,0 +1,122 @@
+{
+ "id": "cc-2032-pie-medium",
+ "seed": 2032,
+ "chart_type": "pie",
+ "difficulty": "medium",
+ "domain": "aqi",
+ "title": "Average AQI by city",
+ "unit": "AQI",
+ "noun": "city",
+ "ordered": false,
+ "labels": [
+  "Surat",
+  "Delhi",
+  "Pune",
+  "Lucknow",
+  "Chennai",
+  "Mumbai"
+ ],
+ "series": [
+  {
+   "name": "Average AQI by city",
+   "values": [
+    102,
+    121,
+    262,
+    293,
+    223,
+    228
+   ]
+  }
+ ],
+ "axis": null,
+ "knobs": {
+  "n": 6,
+  "truncated_axis": false,
+  "value_labels": false,
+  "similar_colors": false,
+  "gridlines": true,
+  "rotate_labels": false
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which city has the largest share?",
+   "answer": "Lucknow",
+   "answer_type": "label",
+   "choices": [
+    "Surat",
+    "Delhi",
+    "Pune",
+    "Lucknow",
+    "Chennai",
+    "Mumbai"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which city has the smallest share?",
+   "answer": "Surat",
+   "answer_type": "label",
+   "choices": [
+    "Surat",
+    "Delhi",
+    "Pune",
+    "Lucknow",
+    "Chennai",
+    "Mumbai"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "share",
+   "text": "What percentage of the total does Lucknow represent?",
+   "answer": 24,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 2,
+   "params": {
+    "label": "Lucknow"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is the share of Chennai larger than the share of Mumbai? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Chennai",
+    "b": "Mumbai"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "second",
+   "text": "Which city has the second-largest share?",
+   "answer": "Pune",
+   "answer_type": "label",
+   "choices": [
+    "Surat",
+    "Delhi",
+    "Pune",
+    "Lucknow",
+    "Chennai",
+    "Mumbai"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}

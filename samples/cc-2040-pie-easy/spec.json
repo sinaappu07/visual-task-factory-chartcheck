@@ -1,0 +1,112 @@
+{
+ "id": "cc-2040-pie-easy",
+ "seed": 2040,
+ "chart_type": "pie",
+ "difficulty": "easy",
+ "domain": "opd",
+ "title": "OPD patients by department",
+ "unit": "patients",
+ "noun": "department",
+ "ordered": false,
+ "labels": [
+  "Oncology",
+  "Orthopedics",
+  "Neurology",
+  "ENT"
+ ],
+ "series": [
+  {
+   "name": "OPD patients by department",
+   "values": [
+    236,
+    86,
+    220,
+    252
+   ]
+  }
+ ],
+ "axis": null,
+ "knobs": {
+  "n": 4,
+  "truncated_axis": false,
+  "value_labels": true,
+  "similar_colors": false,
+  "gridlines": true,
+  "rotate_labels": false
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which department has the largest share?",
+   "answer": "ENT",
+   "answer_type": "label",
+   "choices": [
+    "Oncology",
+    "Orthopedics",
+    "Neurology",
+    "ENT"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which department has the smallest share?",
+   "answer": "Orthopedics",
+   "answer_type": "label",
+   "choices": [
+    "Oncology",
+    "Orthopedics",
+    "Neurology",
+    "ENT"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "share",
+   "text": "What percentage of the total does Orthopedics represent?",
+   "answer": 11,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 2,
+   "params": {
+    "label": "Orthopedics"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is the share of ENT larger than the share of Oncology? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "ENT",
+    "b": "Oncology"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "second",
+   "text": "Which department has the second-largest share?",
+   "answer": "Oncology",
+   "answer_type": "label",
+   "choices": [
+    "Oncology",
+    "Orthopedics",
+    "Neurology",
+    "ENT"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}

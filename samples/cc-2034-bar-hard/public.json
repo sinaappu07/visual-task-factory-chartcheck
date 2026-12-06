@@ -1,0 +1,82 @@
+{
+ "id": "cc-2034-bar-hard",
+ "chart_type": "bar",
+ "title": "Monthly rainfall",
+ "unit": "mm",
+ "axis_max": 360,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which month has the highest value?",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which month has the lowest value?",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What is the approximate value for Jun? (in mm)",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q4",
+   "text": "Is Apr higher than Aug? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "Which month has the second-highest value?",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "cc-2060-pie-hard",
+ "seed": 2060,
+ "chart_type": "pie",
+ "difficulty": "hard",
+ "domain": "aqi",
+ "title": "Average AQI by city",
+ "unit": "AQI",
+ "noun": "city",
+ "ordered": false,
+ "labels": [
+  "Lucknow",
+  "Bengaluru",
+  "Delhi",
+  "Mumbai",
+  "Ahmedabad",
+  "Surat",
+  "Hyderabad",
+  "Patna",
+  "Chennai",
+  "Pune"
+ ],
+ "series": [
+  {
+   "name": "Average AQI by city",
+   "values": [
+    246,
+    80,
+    140,
+    125,
+    187,
+    320,
+    268,
+    219,
+    204,
+    201
+   ]
+  }
+ ],
+ "axis": null,
+ "knobs": {
+  "n": 10,
+  "truncated_axis": false,
+  "value_labels": false,
+  "similar_colors": true,
+  "gridlines": false,
+  "rotate_labels": true
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which city has the largest share?",
+   "answer": "Surat",
+   "answer_type": "label",
+   "choices": [
+    "Lucknow",
+    "Bengaluru",
+    "Delhi",
+    "Mumbai",
+    "Ahmedabad",
+    "Surat",
+    "Hyderabad",
+    "Patna",
+    "Chennai",
+    "Pune"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which city has the smallest share?",
+   "answer": "Bengaluru",
+   "answer_type": "label",
+   "choices": [
+    "Lucknow",
+    "Bengaluru",
+    "Delhi",
+    "Mumbai",
+    "Ahmedabad",
+    "Surat",
+    "Hyderabad",
+    "Patna",
+    "Chennai",
+    "Pune"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "share",
+   "text": "What percentage of the total does Ahmedabad represent?",
+   "answer": 9,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 2,
+   "params": {
+    "label": "Ahmedabad"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is the share of Delhi larger than the share of Hyderabad? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Delhi",
+    "b": "Hyderabad"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "second",
+   "text": "Which city has the second-largest share?",
+   "answer": "Hyderabad",
+   "answer_type": "label",
+   "choices": [
+    "Lucknow",
+    "Bengaluru",
+    "Delhi",
+    "Mumbai",
+    "Ahmedabad",
+    "Surat",
+    "Hyderabad",
+    "Patna",
+    "Chennai",
+    "Pune"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}

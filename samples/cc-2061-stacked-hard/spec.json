@@ -1,0 +1,161 @@
+{
+ "id": "cc-2061-stacked-hard",
+ "seed": 2061,
+ "chart_type": "stacked",
+ "difficulty": "hard",
+ "domain": "rain",
+ "title": "Monthly rainfall",
+ "unit": "mm",
+ "noun": "month",
+ "ordered": true,
+ "labels": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug"
+ ],
+ "series": [
+  {
+   "name": "North",
+   "values": [
+    34,
+    74,
+    42,
+    40,
+    41,
+    40,
+    69,
+    26
+   ]
+  },
+  {
+   "name": "South",
+   "values": [
+    95,
+    80,
+    82,
+    26,
+    88,
+    74,
+    89,
+    78
+   ]
+  },
+  {
+   "name": "West",
+   "values": [
+    53,
+    8,
+    81,
+    4,
+    106,
+    88,
+    40,
+    99
+   ]
+  }
+ ],
+ "axis": {
+  "min": 0,
+  "max": 280,
+  "step": 20,
+  "truncated": false
+ },
+ "knobs": {
+  "n": 8,
+  "truncated_axis": false,
+  "value_labels": false,
+  "similar_colors": true,
+  "gridlines": false,
+  "rotate_labels": true
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "total_max",
+   "text": "Which month has the highest total (all segments combined)?",
+   "answer": "May",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "total_min",
+   "text": "Which month has the lowest total (all segments combined)?",
+   "answer": "Apr",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "segment_max",
+   "text": "In Aug, which segment is the largest?",
+   "answer": "West",
+   "answer_type": "label",
+   "choices": [
+    "North",
+    "South",
+    "West"
+   ],
+   "tolerance": null,
+   "params": {
+    "cat": "Aug"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "segment_value",
+   "text": "What is the value of the North segment for Mar? (in mm)",
+   "answer": 42,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 9,
+   "params": {
+    "cat": "Mar",
+    "series": "North"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "total_compare",
+   "text": "Is the total for Feb higher than the total for Aug? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Feb",
+    "b": "Aug"
+   }
+  }
+ ]
+}

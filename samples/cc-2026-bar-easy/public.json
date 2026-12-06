@@ -1,0 +1,58 @@
+{
+ "id": "cc-2026-bar-easy",
+ "chart_type": "bar",
+ "title": "Runs scored per over",
+ "unit": "runs",
+ "axis_max": 20,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which over has the highest value?",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which over has the lowest value?",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What is the approximate value for Over 2? (in runs)",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q4",
+   "text": "Is Over 2 higher than Over 4? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "Which over has the second-highest value?",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4"
+   ]
+  }
+ ]
+}

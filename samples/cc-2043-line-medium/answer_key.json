@@ -1,0 +1,78 @@
+[
+ {
+  "id": "q1",
+  "type": "max",
+  "answer": "Over 7",
+  "answer_type": "label",
+  "choices": [
+   "Over 1",
+   "Over 2",
+   "Over 3",
+   "Over 4",
+   "Over 5",
+   "Over 6",
+   "Over 7"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q2",
+  "type": "min",
+  "answer": "Over 4",
+  "answer_type": "label",
+  "choices": [
+   "Over 1",
+   "Over 2",
+   "Over 3",
+   "Over 4",
+   "Over 5",
+   "Over 6",
+   "Over 7"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q3",
+  "type": "value",
+  "answer": 18,
+  "answer_type": "number",
+  "choices": null,
+  "tolerance": 2,
+  "params": {
+   "label": "Over 2"
+  }
+ },
+ {
+  "id": "q4",
+  "type": "compare",
+  "answer": "yes",
+  "answer_type": "bool",
+  "choices": [
+   "yes",
+   "no"
+  ],
+  "tolerance": null,
+  "params": {
+   "a": "Over 5",
+   "b": "Over 4"
+  }
+ },
+ {
+  "id": "q5",
+  "type": "trend",
+  "answer": "Over 4 to Over 5",
+  "answer_type": "label",
+  "choices": [
+   "Over 1 to Over 2",
+   "Over 2 to Over 3",
+   "Over 3 to Over 4",
+   "Over 4 to Over 5",
+   "Over 5 to Over 6",
+   "Over 6 to Over 7"
+  ],
+  "tolerance": null,
+  "params": {}
+ }
+]

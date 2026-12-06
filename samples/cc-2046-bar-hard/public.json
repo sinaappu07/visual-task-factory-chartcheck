@@ -1,0 +1,79 @@
+{
+ "id": "cc-2046-bar-hard",
+ "chart_type": "bar",
+ "title": "Runs scored per over",
+ "unit": "runs",
+ "axis_max": 25,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which over has the highest value?",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4",
+    "Over 5",
+    "Over 6",
+    "Over 7",
+    "Over 8",
+    "Over 9",
+    "Over 10",
+    "Over 11"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which over has the lowest value?",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4",
+    "Over 5",
+    "Over 6",
+    "Over 7",
+    "Over 8",
+    "Over 9",
+    "Over 10",
+    "Over 11"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What is the approximate value for Over 9? (in runs)",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q4",
+   "text": "Is Over 9 higher than Over 7? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "Which over has the second-highest value?",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4",
+    "Over 5",
+    "Over 6",
+    "Over 7",
+    "Over 8",
+    "Over 9",
+    "Over 10",
+    "Over 11"
+   ]
+  }
+ ]
+}

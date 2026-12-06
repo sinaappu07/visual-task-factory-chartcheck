@@ -1,0 +1,58 @@
+{
+ "id": "cc-2040-pie-easy",
+ "chart_type": "pie",
+ "title": "OPD patients by department",
+ "unit": "patients",
+ "axis_max": 100,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which department has the largest share?",
+   "answer_type": "label",
+   "choices": [
+    "Oncology",
+    "Orthopedics",
+    "Neurology",
+    "ENT"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which department has the smallest share?",
+   "answer_type": "label",
+   "choices": [
+    "Oncology",
+    "Orthopedics",
+    "Neurology",
+    "ENT"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What percentage of the total does Orthopedics represent?",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q4",
+   "text": "Is the share of ENT larger than the share of Oncology? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "Which department has the second-largest share?",
+   "answer_type": "label",
+   "choices": [
+    "Oncology",
+    "Orthopedics",
+    "Neurology",
+    "ENT"
+   ]
+  }
+ ]
+}

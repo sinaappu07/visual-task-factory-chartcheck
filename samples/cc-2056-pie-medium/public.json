@@ -1,0 +1,64 @@
+{
+ "id": "cc-2056-pie-medium",
+ "chart_type": "pie",
+ "title": "Average AQI by city",
+ "unit": "AQI",
+ "axis_max": 100,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which city has the largest share?",
+   "answer_type": "label",
+   "choices": [
+    "Pune",
+    "Bengaluru",
+    "Mumbai",
+    "Jaipur",
+    "Chennai",
+    "Delhi"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which city has the smallest share?",
+   "answer_type": "label",
+   "choices": [
+    "Pune",
+    "Bengaluru",
+    "Mumbai",
+    "Jaipur",
+    "Chennai",
+    "Delhi"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What percentage of the total does Bengaluru represent?",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q4",
+   "text": "Is the share of Bengaluru larger than the share of Pune? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "Which city has the second-largest share?",
+   "answer_type": "label",
+   "choices": [
+    "Pune",
+    "Bengaluru",
+    "Mumbai",
+    "Jaipur",
+    "Chennai",
+    "Delhi"
+   ]
+  }
+ ]
+}

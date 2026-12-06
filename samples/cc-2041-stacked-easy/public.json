@@ -1,0 +1,59 @@
+{
+ "id": "cc-2041-stacked-easy",
+ "chart_type": "stacked",
+ "title": "Monthly sales",
+ "unit": "Rs lakh",
+ "axis_max": 90,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which month has the highest total (all segments combined)?",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which month has the lowest total (all segments combined)?",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "In May, which segment is the largest?",
+   "answer_type": "label",
+   "choices": [
+    "Online",
+    "Retail",
+    "Wholesale"
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "What is the value of the Online segment for Apr? (in Rs lakh)",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q5",
+   "text": "Is the total for Feb higher than the total for Apr? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  }
+ ]
+}

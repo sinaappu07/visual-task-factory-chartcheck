@@ -1,0 +1,76 @@
+{
+ "id": "cc-2036-pie-hard",
+ "chart_type": "pie",
+ "title": "Monthly rainfall",
+ "unit": "mm",
+ "axis_max": 100,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which month has the largest share?",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which month has the smallest share?",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What percentage of the total does Feb represent?",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q4",
+   "text": "Is the share of Jan larger than the share of Jul? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "Which month has the second-largest share?",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct"
+   ]
+  }
+ ]
+}

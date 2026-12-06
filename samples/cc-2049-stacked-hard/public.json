@@ -1,0 +1,65 @@
+{
+ "id": "cc-2049-stacked-hard",
+ "chart_type": "stacked",
+ "title": "OPD patients by department",
+ "unit": "patients",
+ "axis_max": 240,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which department has the highest total (all segments combined)?",
+   "answer_type": "label",
+   "choices": [
+    "Pediatrics",
+    "Dermatology",
+    "Radiology",
+    "Urology",
+    "Orthopedics",
+    "Cardiology",
+    "Gynecology",
+    "ENT"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which department has the lowest total (all segments combined)?",
+   "answer_type": "label",
+   "choices": [
+    "Pediatrics",
+    "Dermatology",
+    "Radiology",
+    "Urology",
+    "Orthopedics",
+    "Cardiology",
+    "Gynecology",
+    "ENT"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "In Urology, which segment is the largest?",
+   "answer_type": "label",
+   "choices": [
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "What is the value of the 2026 segment for Radiology? (in patients)",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q5",
+   "text": "Is the total for Orthopedics higher than the total for Urology? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "cc-2038-bar-easy",
+ "chart_type": "bar",
+ "title": "Students enrolled by branch",
+ "unit": "students",
+ "axis_max": 200,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which branch has the highest value?",
+   "answer_type": "label",
+   "choices": [
+    "CSE",
+    "IT",
+    "EE",
+    "ECE",
+    "CE"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which branch has the lowest value?",
+   "answer_type": "label",
+   "choices": [
+    "CSE",
+    "IT",
+    "EE",
+    "ECE",
+    "CE"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What is the approximate value for EE? (in students)",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q4",
+   "text": "Is IT higher than CSE? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "Which branch has the second-highest value?",
+   "answer_type": "label",
+   "choices": [
+    "CSE",
+    "IT",
+    "EE",
+    "ECE",
+    "CE"
+   ]
+  }
+ ]
+}

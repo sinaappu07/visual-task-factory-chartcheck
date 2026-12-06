@@ -21,6 +21,10 @@ seed -> spec (numbers + 5 questions + key) -> render PNG -> verify twice -> task
 | Slow to extend | Difficulty knobs and unlimited seeds |
 | Hard to reproduce | Same seed gives the same task in Python, the browser and Docker |
 
+## Application and why errors matter
+
+AI assistants are increasingly asked to read charts in business dashboards, health and pollution reports, school results and bills. A misread truncated axis or a swapped label produces a confident but wrong answer that people act on. ChartCheck uses synthetic bar, line, pie and stacked charts across 7 domains (sales, city AQI, enrolment by branch, cricket runs per over, rainfall, hospital OPD, app downloads). The difficulty knobs recreate known failure triggers: truncated axes, similar colours, rotated labels, missing value labels and many marks. Reference answers are computed from the numbers, recomputed independently, read back from the rendered picture and mutation-tested, so no model is involved in producing or checking a key.
+
 ## How answers are verified
 
 1. **Spec check.** Each answer is recomputed with a different code path (sorting and dictionary lookups, not the scans used to write the question) and must equal the key.

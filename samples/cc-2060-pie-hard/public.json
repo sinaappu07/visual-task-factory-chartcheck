@@ -1,0 +1,76 @@
+{
+ "id": "cc-2060-pie-hard",
+ "chart_type": "pie",
+ "title": "Average AQI by city",
+ "unit": "AQI",
+ "axis_max": 100,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which city has the largest share?",
+   "answer_type": "label",
+   "choices": [
+    "Lucknow",
+    "Bengaluru",
+    "Delhi",
+    "Mumbai",
+    "Ahmedabad",
+    "Surat",
+    "Hyderabad",
+    "Patna",
+    "Chennai",
+    "Pune"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which city has the smallest share?",
+   "answer_type": "label",
+   "choices": [
+    "Lucknow",
+    "Bengaluru",
+    "Delhi",
+    "Mumbai",
+    "Ahmedabad",
+    "Surat",
+    "Hyderabad",
+    "Patna",
+    "Chennai",
+    "Pune"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What percentage of the total does Ahmedabad represent?",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q4",
+   "text": "Is the share of Delhi larger than the share of Hyderabad? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "Which city has the second-largest share?",
+   "answer_type": "label",
+   "choices": [
+    "Lucknow",
+    "Bengaluru",
+    "Delhi",
+    "Mumbai",
+    "Ahmedabad",
+    "Surat",
+    "Hyderabad",
+    "Patna",
+    "Chennai",
+    "Pune"
+   ]
+  }
+ ]
+}

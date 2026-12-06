@@ -1,0 +1,76 @@
+[
+ {
+  "id": "q1",
+  "type": "max",
+  "answer": "Delhi",
+  "answer_type": "label",
+  "choices": [
+   "Chennai",
+   "Mumbai",
+   "Bengaluru",
+   "Jaipur",
+   "Delhi",
+   "Hyderabad"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q2",
+  "type": "min",
+  "answer": "Jaipur",
+  "answer_type": "label",
+  "choices": [
+   "Chennai",
+   "Mumbai",
+   "Bengaluru",
+   "Jaipur",
+   "Delhi",
+   "Hyderabad"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q3",
+  "type": "share",
+  "answer": 20,
+  "answer_type": "number",
+  "choices": null,
+  "tolerance": 2,
+  "params": {
+   "label": "Chennai"
+  }
+ },
+ {
+  "id": "q4",
+  "type": "compare",
+  "answer": "yes",
+  "answer_type": "bool",
+  "choices": [
+   "yes",
+   "no"
+  ],
+  "tolerance": null,
+  "params": {
+   "a": "Chennai",
+   "b": "Mumbai"
+  }
+ },
+ {
+  "id": "q5",
+  "type": "second",
+  "answer": "Chennai",
+  "answer_type": "label",
+  "choices": [
+   "Chennai",
+   "Mumbai",
+   "Bengaluru",
+   "Jaipur",
+   "Delhi",
+   "Hyderabad"
+  ],
+  "tolerance": null,
+  "params": {}
+ }
+]

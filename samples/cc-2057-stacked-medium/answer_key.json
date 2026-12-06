@@ -1,0 +1,76 @@
+[
+ {
+  "id": "q1",
+  "type": "total_max",
+  "answer": "CE",
+  "answer_type": "label",
+  "choices": [
+   "Biotech",
+   "IT",
+   "EE",
+   "CE",
+   "ECE",
+   "Aerospace"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q2",
+  "type": "total_min",
+  "answer": "EE",
+  "answer_type": "label",
+  "choices": [
+   "Biotech",
+   "IT",
+   "EE",
+   "CE",
+   "ECE",
+   "Aerospace"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q3",
+  "type": "segment_max",
+  "answer": "North",
+  "answer_type": "label",
+  "choices": [
+   "North",
+   "South",
+   "West"
+  ],
+  "tolerance": null,
+  "params": {
+   "cat": "IT"
+  }
+ },
+ {
+  "id": "q4",
+  "type": "segment_value",
+  "answer": 46,
+  "answer_type": "number",
+  "choices": null,
+  "tolerance": 5,
+  "params": {
+   "cat": "ECE",
+   "series": "West"
+  }
+ },
+ {
+  "id": "q5",
+  "type": "total_compare",
+  "answer": "yes",
+  "answer_type": "bool",
+  "choices": [
+   "yes",
+   "no"
+  ],
+  "tolerance": null,
+  "params": {
+   "a": "CE",
+   "b": "IT"
+  }
+ }
+]

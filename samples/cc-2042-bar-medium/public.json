@@ -1,0 +1,64 @@
+{
+ "id": "cc-2042-bar-medium",
+ "chart_type": "bar",
+ "title": "Students enrolled by branch",
+ "unit": "students",
+ "axis_max": 200,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which branch has the highest value?",
+   "answer_type": "label",
+   "choices": [
+    "EE",
+    "Aerospace",
+    "Biotech",
+    "Textile",
+    "Mining",
+    "AI&DS"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which branch has the lowest value?",
+   "answer_type": "label",
+   "choices": [
+    "EE",
+    "Aerospace",
+    "Biotech",
+    "Textile",
+    "Mining",
+    "AI&DS"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What is the approximate value for Textile? (in students)",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q4",
+   "text": "Is Aerospace higher than Textile? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "Which branch has the second-highest value?",
+   "answer_type": "label",
+   "choices": [
+    "EE",
+    "Aerospace",
+    "Biotech",
+    "Textile",
+    "Mining",
+    "AI&DS"
+   ]
+  }
+ ]
+}

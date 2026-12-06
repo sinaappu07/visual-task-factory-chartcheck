@@ -1,0 +1,70 @@
+[
+ {
+  "id": "q1",
+  "type": "max",
+  "answer": "Over 1",
+  "answer_type": "label",
+  "choices": [
+   "Over 1",
+   "Over 2",
+   "Over 3",
+   "Over 4"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q2",
+  "type": "min",
+  "answer": "Over 3",
+  "answer_type": "label",
+  "choices": [
+   "Over 1",
+   "Over 2",
+   "Over 3",
+   "Over 4"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q3",
+  "type": "value",
+  "answer": 10,
+  "answer_type": "number",
+  "choices": null,
+  "tolerance": 1,
+  "params": {
+   "label": "Over 2"
+  }
+ },
+ {
+  "id": "q4",
+  "type": "compare",
+  "answer": "yes",
+  "answer_type": "bool",
+  "choices": [
+   "yes",
+   "no"
+  ],
+  "tolerance": null,
+  "params": {
+   "a": "Over 2",
+   "b": "Over 4"
+  }
+ },
+ {
+  "id": "q5",
+  "type": "second",
+  "answer": "Over 2",
+  "answer_type": "label",
+  "choices": [
+   "Over 1",
+   "Over 2",
+   "Over 3",
+   "Over 4"
+  ],
+  "tolerance": null,
+  "params": {}
+ }
+]

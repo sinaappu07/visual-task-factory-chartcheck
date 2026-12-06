@@ -1,0 +1,63 @@
+{
+ "id": "cc-2045-stacked-medium",
+ "chart_type": "stacked",
+ "title": "Students enrolled by branch",
+ "unit": "students",
+ "axis_max": 150,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which branch has the highest total (all segments combined)?",
+   "answer_type": "label",
+   "choices": [
+    "Biotech",
+    "CE",
+    "EE",
+    "Mining",
+    "Textile",
+    "AI&DS",
+    "CSE"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which branch has the lowest total (all segments combined)?",
+   "answer_type": "label",
+   "choices": [
+    "Biotech",
+    "CE",
+    "EE",
+    "Mining",
+    "Textile",
+    "AI&DS",
+    "CSE"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "In EE, which segment is the largest?",
+   "answer_type": "label",
+   "choices": [
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "What is the value of the 2025 segment for Biotech? (in students)",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q5",
+   "text": "Is the total for EE higher than the total for AI&DS? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  }
+ ]
+}

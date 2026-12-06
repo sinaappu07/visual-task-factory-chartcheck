@@ -1,0 +1,142 @@
+{
+ "id": "cc-2036-pie-hard",
+ "seed": 2036,
+ "chart_type": "pie",
+ "difficulty": "hard",
+ "domain": "rain",
+ "title": "Monthly rainfall",
+ "unit": "mm",
+ "noun": "month",
+ "ordered": true,
+ "labels": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "series": [
+  {
+   "name": "Monthly rainfall",
+   "values": [
+    123,
+    168,
+    49,
+    105,
+    226,
+    62,
+    126,
+    81,
+    187,
+    96
+   ]
+  }
+ ],
+ "axis": null,
+ "knobs": {
+  "n": 10,
+  "truncated_axis": false,
+  "value_labels": false,
+  "similar_colors": true,
+  "gridlines": false,
+  "rotate_labels": true
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which month has the largest share?",
+   "answer": "May",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which month has the smallest share?",
+   "answer": "Mar",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "share",
+   "text": "What percentage of the total does Feb represent?",
+   "answer": 14,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 2,
+   "params": {
+    "label": "Feb"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is the share of Jan larger than the share of Jul? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Jan",
+    "b": "Jul"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "second",
+   "text": "Which month has the second-largest share?",
+   "answer": "Sep",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}

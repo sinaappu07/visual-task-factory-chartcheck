@@ -1,0 +1,66 @@
+{
+ "id": "cc-2043-line-medium",
+ "chart_type": "line",
+ "title": "Runs scored per over",
+ "unit": "runs",
+ "axis_max": 25,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which over has the highest value?",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4",
+    "Over 5",
+    "Over 6",
+    "Over 7"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which over has the lowest value?",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4",
+    "Over 5",
+    "Over 6",
+    "Over 7"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What is the approximate value for Over 2? (in runs)",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q4",
+   "text": "Is Over 5 higher than Over 4? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "Between which two consecutive overs is the biggest increase? Answer like 'A to B'.",
+   "answer_type": "label",
+   "choices": [
+    "Over 1 to Over 2",
+    "Over 2 to Over 3",
+    "Over 3 to Over 4",
+    "Over 4 to Over 5",
+    "Over 5 to Over 6",
+    "Over 6 to Over 7"
+   ]
+  }
+ ]
+}

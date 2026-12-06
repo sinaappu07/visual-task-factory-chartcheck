@@ -1,0 +1,88 @@
+[
+ {
+  "id": "q1",
+  "type": "max",
+  "answer": "Dental",
+  "answer_type": "label",
+  "choices": [
+   "Orthopedics",
+   "Dental",
+   "Dermatology",
+   "Pediatrics",
+   "Oncology",
+   "Urology",
+   "Cardiology",
+   "Radiology",
+   "ENT",
+   "Ophthalmology"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q2",
+  "type": "min",
+  "answer": "Dermatology",
+  "answer_type": "label",
+  "choices": [
+   "Orthopedics",
+   "Dental",
+   "Dermatology",
+   "Pediatrics",
+   "Oncology",
+   "Urology",
+   "Cardiology",
+   "Radiology",
+   "ENT",
+   "Ophthalmology"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q3",
+  "type": "share",
+  "answer": 10,
+  "answer_type": "number",
+  "choices": null,
+  "tolerance": 2,
+  "params": {
+   "label": "Urology"
+  }
+ },
+ {
+  "id": "q4",
+  "type": "compare",
+  "answer": "yes",
+  "answer_type": "bool",
+  "choices": [
+   "yes",
+   "no"
+  ],
+  "tolerance": null,
+  "params": {
+   "a": "Pediatrics",
+   "b": "Cardiology"
+  }
+ },
+ {
+  "id": "q5",
+  "type": "second",
+  "answer": "ENT",
+  "answer_type": "label",
+  "choices": [
+   "Orthopedics",
+   "Dental",
+   "Dermatology",
+   "Pediatrics",
+   "Oncology",
+   "Urology",
+   "Cardiology",
+   "Radiology",
+   "ENT",
+   "Ophthalmology"
+  ],
+  "tolerance": null,
+  "params": {}
+ }
+]

@@ -1,0 +1,155 @@
+{
+ "id": "cc-2045-stacked-medium",
+ "seed": 2045,
+ "chart_type": "stacked",
+ "difficulty": "medium",
+ "domain": "branch",
+ "title": "Students enrolled by branch",
+ "unit": "students",
+ "noun": "branch",
+ "ordered": false,
+ "labels": [
+  "Biotech",
+  "CE",
+  "EE",
+  "Mining",
+  "Textile",
+  "AI&DS",
+  "CSE"
+ ],
+ "series": [
+  {
+   "name": "2024",
+   "values": [
+    39,
+    28,
+    28,
+    33,
+    21,
+    32,
+    57
+   ]
+  },
+  {
+   "name": "2025",
+   "values": [
+    17,
+    39,
+    18,
+    28,
+    57,
+    34,
+    33
+   ]
+  },
+  {
+   "name": "2026",
+   "values": [
+    32,
+    41,
+    50,
+    16,
+    56,
+    13,
+    39
+   ]
+  }
+ ],
+ "axis": {
+  "min": 0,
+  "max": 150,
+  "step": 10,
+  "truncated": false
+ },
+ "knobs": {
+  "n": 7,
+  "truncated_axis": false,
+  "value_labels": false,
+  "similar_colors": false,
+  "gridlines": true,
+  "rotate_labels": false
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "total_max",
+   "text": "Which branch has the highest total (all segments combined)?",
+   "answer": "Textile",
+   "answer_type": "label",
+   "choices": [
+    "Biotech",
+    "CE",
+    "EE",
+    "Mining",
+    "Textile",
+    "AI&DS",
+    "CSE"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "total_min",
+   "text": "Which branch has the lowest total (all segments combined)?",
+   "answer": "Mining",
+   "answer_type": "label",
+   "choices": [
+    "Biotech",
+    "CE",
+    "EE",
+    "Mining",
+    "Textile",
+    "AI&DS",
+    "CSE"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "segment_max",
+   "text": "In EE, which segment is the largest?",
+   "answer": "2026",
+   "answer_type": "label",
+   "choices": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "tolerance": null,
+   "params": {
+    "cat": "EE"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "segment_value",
+   "text": "What is the value of the 2025 segment for Biotech? (in students)",
+   "answer": 17,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 5,
+   "params": {
+    "cat": "Biotech",
+    "series": "2025"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "total_compare",
+   "text": "Is the total for EE higher than the total for AI&DS? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "EE",
+    "b": "AI&DS"
+   }
+  }
+ ]
+}

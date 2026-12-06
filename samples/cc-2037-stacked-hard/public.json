@@ -1,0 +1,65 @@
+{
+ "id": "cc-2037-stacked-hard",
+ "chart_type": "stacked",
+ "title": "Average AQI by city",
+ "unit": "AQI",
+ "axis_max": 280,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which city has the highest total (all segments combined)?",
+   "answer_type": "label",
+   "choices": [
+    "Lucknow",
+    "Jaipur",
+    "Patna",
+    "Kolkata",
+    "Delhi",
+    "Surat",
+    "Bengaluru",
+    "Chennai"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which city has the lowest total (all segments combined)?",
+   "answer_type": "label",
+   "choices": [
+    "Lucknow",
+    "Jaipur",
+    "Patna",
+    "Kolkata",
+    "Delhi",
+    "Surat",
+    "Bengaluru",
+    "Chennai"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "In Delhi, which segment is the largest?",
+   "answer_type": "label",
+   "choices": [
+    "North",
+    "South",
+    "West"
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "What is the value of the West segment for Kolkata? (in AQI)",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q5",
+   "text": "Is the total for Chennai higher than the total for Surat? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  }
+ ]
+}

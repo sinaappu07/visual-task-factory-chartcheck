@@ -1,0 +1,72 @@
+[
+ {
+  "id": "q1",
+  "type": "max",
+  "answer": "Wk 4",
+  "answer_type": "label",
+  "choices": [
+   "Wk 1",
+   "Wk 2",
+   "Wk 3",
+   "Wk 4",
+   "Wk 5"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q2",
+  "type": "min",
+  "answer": "Wk 2",
+  "answer_type": "label",
+  "choices": [
+   "Wk 1",
+   "Wk 2",
+   "Wk 3",
+   "Wk 4",
+   "Wk 5"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q3",
+  "type": "value",
+  "answer": 62,
+  "answer_type": "number",
+  "choices": null,
+  "tolerance": 5,
+  "params": {
+   "label": "Wk 5"
+  }
+ },
+ {
+  "id": "q4",
+  "type": "compare",
+  "answer": "yes",
+  "answer_type": "bool",
+  "choices": [
+   "yes",
+   "no"
+  ],
+  "tolerance": null,
+  "params": {
+   "a": "Wk 4",
+   "b": "Wk 5"
+  }
+ },
+ {
+  "id": "q5",
+  "type": "trend",
+  "answer": "Wk 3 to Wk 4",
+  "answer_type": "label",
+  "choices": [
+   "Wk 1 to Wk 2",
+   "Wk 2 to Wk 3",
+   "Wk 3 to Wk 4",
+   "Wk 4 to Wk 5"
+  ],
+  "tolerance": null,
+  "params": {}
+ }
+]

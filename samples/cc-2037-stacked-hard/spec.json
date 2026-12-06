@@ -1,0 +1,161 @@
+{
+ "id": "cc-2037-stacked-hard",
+ "seed": 2037,
+ "chart_type": "stacked",
+ "difficulty": "hard",
+ "domain": "aqi",
+ "title": "Average AQI by city",
+ "unit": "AQI",
+ "noun": "city",
+ "ordered": false,
+ "labels": [
+  "Lucknow",
+  "Jaipur",
+  "Patna",
+  "Kolkata",
+  "Delhi",
+  "Surat",
+  "Bengaluru",
+  "Chennai"
+ ],
+ "series": [
+  {
+   "name": "North",
+   "values": [
+    28,
+    88,
+    67,
+    26,
+    38,
+    20,
+    80,
+    106
+   ]
+  },
+  {
+   "name": "South",
+   "values": [
+    27,
+    33,
+    72,
+    52,
+    43,
+    33,
+    39,
+    90
+   ]
+  },
+  {
+   "name": "West",
+   "values": [
+    97,
+    46,
+    103,
+    61,
+    73,
+    42,
+    31,
+    53
+   ]
+  }
+ ],
+ "axis": {
+  "min": 0,
+  "max": 280,
+  "step": 20,
+  "truncated": false
+ },
+ "knobs": {
+  "n": 8,
+  "truncated_axis": false,
+  "value_labels": false,
+  "similar_colors": true,
+  "gridlines": false,
+  "rotate_labels": true
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "total_max",
+   "text": "Which city has the highest total (all segments combined)?",
+   "answer": "Chennai",
+   "answer_type": "label",
+   "choices": [
+    "Lucknow",
+    "Jaipur",
+    "Patna",
+    "Kolkata",
+    "Delhi",
+    "Surat",
+    "Bengaluru",
+    "Chennai"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "total_min",
+   "text": "Which city has the lowest total (all segments combined)?",
+   "answer": "Surat",
+   "answer_type": "label",
+   "choices": [
+    "Lucknow",
+    "Jaipur",
+    "Patna",
+    "Kolkata",
+    "Delhi",
+    "Surat",
+    "Bengaluru",
+    "Chennai"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "segment_max",
+   "text": "In Delhi, which segment is the largest?",
+   "answer": "West",
+   "answer_type": "label",
+   "choices": [
+    "North",
+    "South",
+    "West"
+   ],
+   "tolerance": null,
+   "params": {
+    "cat": "Delhi"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "segment_value",
+   "text": "What is the value of the West segment for Kolkata? (in AQI)",
+   "answer": 61,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 9,
+   "params": {
+    "cat": "Kolkata",
+    "series": "West"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "total_compare",
+   "text": "Is the total for Chennai higher than the total for Surat? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Chennai",
+    "b": "Surat"
+   }
+  }
+ ]
+}

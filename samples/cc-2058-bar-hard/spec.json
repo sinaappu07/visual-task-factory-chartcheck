@@ -1,0 +1,142 @@
+{
+ "id": "cc-2058-bar-hard",
+ "seed": 2058,
+ "chart_type": "bar",
+ "difficulty": "hard",
+ "domain": "sales",
+ "title": "Monthly sales",
+ "unit": "Rs lakh",
+ "noun": "month",
+ "ordered": true,
+ "labels": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep"
+ ],
+ "series": [
+  {
+   "name": "Monthly sales",
+   "values": [
+    79,
+    93,
+    42,
+    59,
+    58,
+    82,
+    26,
+    64,
+    37
+   ]
+  }
+ ],
+ "axis": {
+  "min": 15,
+  "max": 110,
+  "step": 10,
+  "truncated": true
+ },
+ "knobs": {
+  "n": 9,
+  "truncated_axis": true,
+  "value_labels": false,
+  "similar_colors": true,
+  "gridlines": false,
+  "rotate_labels": true
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which month has the highest value?",
+   "answer": "Feb",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which month has the lowest value?",
+   "answer": "Jul",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "value",
+   "text": "What is the approximate value for Mar? (in Rs lakh)",
+   "answer": 42,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 6,
+   "params": {
+    "label": "Mar"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is May higher than Apr? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "May",
+    "b": "Apr"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "second",
+   "text": "Which month has the second-highest value?",
+   "answer": "Jun",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}

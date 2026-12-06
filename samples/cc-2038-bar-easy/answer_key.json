@@ -1,0 +1,73 @@
+[
+ {
+  "id": "q1",
+  "type": "max",
+  "answer": "EE",
+  "answer_type": "label",
+  "choices": [
+   "CSE",
+   "IT",
+   "EE",
+   "ECE",
+   "CE"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q2",
+  "type": "min",
+  "answer": "IT",
+  "answer_type": "label",
+  "choices": [
+   "CSE",
+   "IT",
+   "EE",
+   "ECE",
+   "CE"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q3",
+  "type": "value",
+  "answer": 179,
+  "answer_type": "number",
+  "choices": null,
+  "tolerance": 11,
+  "params": {
+   "label": "EE"
+  }
+ },
+ {
+  "id": "q4",
+  "type": "compare",
+  "answer": "no",
+  "answer_type": "bool",
+  "choices": [
+   "yes",
+   "no"
+  ],
+  "tolerance": null,
+  "params": {
+   "a": "IT",
+   "b": "CSE"
+  }
+ },
+ {
+  "id": "q5",
+  "type": "second",
+  "answer": "CSE",
+  "answer_type": "label",
+  "choices": [
+   "CSE",
+   "IT",
+   "EE",
+   "ECE",
+   "CE"
+  ],
+  "tolerance": null,
+  "params": {}
+ }
+]

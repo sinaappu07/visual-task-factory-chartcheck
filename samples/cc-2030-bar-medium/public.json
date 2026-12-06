@@ -1,0 +1,70 @@
+{
+ "id": "cc-2030-bar-medium",
+ "chart_type": "bar",
+ "title": "Weekly app downloads",
+ "unit": "thousand",
+ "axis_max": 80,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which week has the highest value?",
+   "answer_type": "label",
+   "choices": [
+    "Wk 1",
+    "Wk 2",
+    "Wk 3",
+    "Wk 4",
+    "Wk 5",
+    "Wk 6",
+    "Wk 7",
+    "Wk 8"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which week has the lowest value?",
+   "answer_type": "label",
+   "choices": [
+    "Wk 1",
+    "Wk 2",
+    "Wk 3",
+    "Wk 4",
+    "Wk 5",
+    "Wk 6",
+    "Wk 7",
+    "Wk 8"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What is the approximate value for Wk 1? (in thousand)",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q4",
+   "text": "Is Wk 4 higher than Wk 6? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "Which week has the second-highest value?",
+   "answer_type": "label",
+   "choices": [
+    "Wk 1",
+    "Wk 2",
+    "Wk 3",
+    "Wk 4",
+    "Wk 5",
+    "Wk 6",
+    "Wk 7",
+    "Wk 8"
+   ]
+  }
+ ]
+}

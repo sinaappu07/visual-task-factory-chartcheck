@@ -1,0 +1,78 @@
+[
+ {
+  "id": "q1",
+  "type": "total_max",
+  "answer": "Textile",
+  "answer_type": "label",
+  "choices": [
+   "Biotech",
+   "CE",
+   "EE",
+   "Mining",
+   "Textile",
+   "AI&DS",
+   "CSE"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q2",
+  "type": "total_min",
+  "answer": "Mining",
+  "answer_type": "label",
+  "choices": [
+   "Biotech",
+   "CE",
+   "EE",
+   "Mining",
+   "Textile",
+   "AI&DS",
+   "CSE"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q3",
+  "type": "segment_max",
+  "answer": "2026",
+  "answer_type": "label",
+  "choices": [
+   "2024",
+   "2025",
+   "2026"
+  ],
+  "tolerance": null,
+  "params": {
+   "cat": "EE"
+  }
+ },
+ {
+  "id": "q4",
+  "type": "segment_value",
+  "answer": 17,
+  "answer_type": "number",
+  "choices": null,
+  "tolerance": 5,
+  "params": {
+   "cat": "Biotech",
+   "series": "2025"
+  }
+ },
+ {
+  "id": "q5",
+  "type": "total_compare",
+  "answer": "yes",
+  "answer_type": "bool",
+  "choices": [
+   "yes",
+   "no"
+  ],
+  "tolerance": null,
+  "params": {
+   "a": "EE",
+   "b": "AI&DS"
+  }
+ }
+]

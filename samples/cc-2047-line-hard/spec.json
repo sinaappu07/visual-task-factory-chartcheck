@@ -1,0 +1,156 @@
+{
+ "id": "cc-2047-line-hard",
+ "seed": 2047,
+ "chart_type": "line",
+ "difficulty": "hard",
+ "domain": "sales",
+ "title": "Monthly sales",
+ "unit": "Rs lakh",
+ "noun": "month",
+ "ordered": true,
+ "labels": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov",
+  "Dec"
+ ],
+ "series": [
+  {
+   "name": "Monthly sales",
+   "values": [
+    93,
+    63,
+    49,
+    45,
+    56,
+    74,
+    85,
+    65,
+    70,
+    25,
+    30,
+    31
+   ]
+  }
+ ],
+ "axis": {
+  "min": 15,
+  "max": 110,
+  "step": 10,
+  "truncated": true
+ },
+ "knobs": {
+  "n": 12,
+  "truncated_axis": true,
+  "value_labels": false,
+  "similar_colors": true,
+  "gridlines": false,
+  "rotate_labels": true
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which month has the highest value?",
+   "answer": "Jan",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which month has the lowest value?",
+   "answer": "Oct",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "value",
+   "text": "What is the approximate value for Oct? (in Rs lakh)",
+   "answer": 25,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 6,
+   "params": {
+    "label": "Oct"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is Jun higher than Sep? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Jun",
+    "b": "Sep"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "trend",
+   "text": "Between which two consecutive months is the biggest increase? Answer like 'A to B'.",
+   "answer": "May to Jun",
+   "answer_type": "label",
+   "choices": [
+    "Jan to Feb",
+    "Feb to Mar",
+    "Mar to Apr",
+    "Apr to May",
+    "May to Jun",
+    "Jun to Jul",
+    "Jul to Aug",
+    "Aug to Sep",
+    "Sep to Oct",
+    "Oct to Nov",
+    "Nov to Dec"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}

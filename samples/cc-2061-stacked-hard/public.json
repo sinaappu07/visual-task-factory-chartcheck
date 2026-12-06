@@ -1,0 +1,65 @@
+{
+ "id": "cc-2061-stacked-hard",
+ "chart_type": "stacked",
+ "title": "Monthly rainfall",
+ "unit": "mm",
+ "axis_max": 280,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which month has the highest total (all segments combined)?",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which month has the lowest total (all segments combined)?",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "In Aug, which segment is the largest?",
+   "answer_type": "label",
+   "choices": [
+    "North",
+    "South",
+    "West"
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "What is the value of the North segment for Mar? (in mm)",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q5",
+   "text": "Is the total for Feb higher than the total for Aug? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  }
+ ]
+}

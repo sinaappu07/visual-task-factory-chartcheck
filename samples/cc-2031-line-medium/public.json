@@ -1,0 +1,63 @@
+{
+ "id": "cc-2031-line-medium",
+ "chart_type": "line",
+ "title": "Monthly sales",
+ "unit": "Rs lakh",
+ "axis_max": 100,
+ "image": "chart.png",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which month has the highest value?",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which month has the lowest value?",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What is the approximate value for May? (in Rs lakh)",
+   "answer_type": "number",
+   "choices": null
+  },
+  {
+   "id": "q4",
+   "text": "Is May higher than Mar? Answer yes or no.",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "Between which two consecutive months is the biggest increase? Answer like 'A to B'.",
+   "answer_type": "label",
+   "choices": [
+    "Jan to Feb",
+    "Feb to Mar",
+    "Mar to Apr",
+    "Apr to May",
+    "May to Jun"
+   ]
+  }
+ ]
+}

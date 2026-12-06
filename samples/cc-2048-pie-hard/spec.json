@@ -1,0 +1,142 @@
+{
+ "id": "cc-2048-pie-hard",
+ "seed": 2048,
+ "chart_type": "pie",
+ "difficulty": "hard",
+ "domain": "opd",
+ "title": "OPD patients by department",
+ "unit": "patients",
+ "noun": "department",
+ "ordered": false,
+ "labels": [
+  "Orthopedics",
+  "Dental",
+  "Dermatology",
+  "Pediatrics",
+  "Oncology",
+  "Urology",
+  "Cardiology",
+  "Radiology",
+  "ENT",
+  "Ophthalmology"
+ ],
+ "series": [
+  {
+   "name": "OPD patients by department",
+   "values": [
+    149,
+    199,
+    32,
+    103,
+    97,
+    108,
+    59,
+    93,
+    183,
+    66
+   ]
+  }
+ ],
+ "axis": null,
+ "knobs": {
+  "n": 10,
+  "truncated_axis": false,
+  "value_labels": false,
+  "similar_colors": true,
+  "gridlines": false,
+  "rotate_labels": true
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which department has the largest share?",
+   "answer": "Dental",
+   "answer_type": "label",
+   "choices": [
+    "Orthopedics",
+    "Dental",
+    "Dermatology",
+    "Pediatrics",
+    "Oncology",
+    "Urology",
+    "Cardiology",
+    "Radiology",
+    "ENT",
+    "Ophthalmology"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which department has the smallest share?",
+   "answer": "Dermatology",
+   "answer_type": "label",
+   "choices": [
+    "Orthopedics",
+    "Dental",
+    "Dermatology",
+    "Pediatrics",
+    "Oncology",
+    "Urology",
+    "Cardiology",
+    "Radiology",
+    "ENT",
+    "Ophthalmology"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "share",
+   "text": "What percentage of the total does Urology represent?",
+   "answer": 10,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 2,
+   "params": {
+    "label": "Urology"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is the share of Pediatrics larger than the share of Cardiology? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Pediatrics",
+    "b": "Cardiology"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "second",
+   "text": "Which department has the second-largest share?",
+   "answer": "ENT",
+   "answer_type": "label",
+   "choices": [
+    "Orthopedics",
+    "Dental",
+    "Dermatology",
+    "Pediatrics",
+    "Oncology",
+    "Urology",
+    "Cardiology",
+    "Radiology",
+    "ENT",
+    "Ophthalmology"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}

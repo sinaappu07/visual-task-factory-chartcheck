@@ -1,0 +1,70 @@
+[
+ {
+  "id": "q1",
+  "type": "max",
+  "answer": "Gynecology",
+  "answer_type": "label",
+  "choices": [
+   "Radiology",
+   "Urology",
+   "Gynecology",
+   "Orthopedics"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q2",
+  "type": "min",
+  "answer": "Radiology",
+  "answer_type": "label",
+  "choices": [
+   "Radiology",
+   "Urology",
+   "Gynecology",
+   "Orthopedics"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q3",
+  "type": "value",
+  "answer": 222,
+  "answer_type": "number",
+  "choices": null,
+  "tolerance": 14,
+  "params": {
+   "label": "Gynecology"
+  }
+ },
+ {
+  "id": "q4",
+  "type": "compare",
+  "answer": "yes",
+  "answer_type": "bool",
+  "choices": [
+   "yes",
+   "no"
+  ],
+  "tolerance": null,
+  "params": {
+   "a": "Gynecology",
+   "b": "Urology"
+  }
+ },
+ {
+  "id": "q5",
+  "type": "second",
+  "answer": "Orthopedics",
+  "answer_type": "label",
+  "choices": [
+   "Radiology",
+   "Urology",
+   "Gynecology",
+   "Orthopedics"
+  ],
+  "tolerance": null,
+  "params": {}
+ }
+]

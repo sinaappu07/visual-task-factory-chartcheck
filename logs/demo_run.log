@@ -1,0 +1,73 @@
+== SYNOVA ChartCheck: end-to-end demo ==
+[1/6] generate + verify 36 task packages (seed 2026)
+  [ok] cc-2026-bar-easy             bar     easy   n=4  verified (spec + render)
+  [ok] cc-2027-line-easy            line    easy   n=5  verified (spec + render)
+  [ok] cc-2028-pie-easy             pie     easy   n=5  verified (spec + render)
+  [ok] cc-2029-stacked-easy         stacked easy   n=5  verified (spec + render)
+  [ok] cc-2030-bar-medium           bar     medium n=8  verified (spec + render)
+  [ok] cc-2031-line-medium          line    medium n=6  verified (spec + render)
+  [ok] cc-2032-pie-medium           pie     medium n=6  verified (spec + render)
+  [ok] cc-2033-stacked-medium       stacked medium n=6  verified (spec + render)
+  [ok] cc-2034-bar-hard             bar     hard   n=12 verified (spec + render)
+  [ok] cc-2035-line-hard            line    hard   n=11 verified (spec + render)
+  [ok] cc-2036-pie-hard             pie     hard   n=10 verified (spec + render)
+  [ok] cc-2037-stacked-hard         stacked hard   n=8  verified (spec + render)
+  [ok] cc-2038-bar-easy             bar     easy   n=5  verified (spec + render)
+  [ok] cc-2039-line-easy            line    easy   n=4  verified (spec + render)
+  [ok] cc-2040-pie-easy             pie     easy   n=4  verified (spec + render)
+  [ok] cc-2041-stacked-easy         stacked easy   n=5  verified (spec + render)
+  [ok] cc-2042-bar-medium           bar     medium n=6  verified (spec + render)
+  [ok] cc-2043-line-medium          line    medium n=7  verified (spec + render)
+  [ok] cc-2044-pie-medium           pie     medium n=6  verified (spec + render)
+  [ok] cc-2045-stacked-medium       stacked medium n=7  verified (spec + render)
+  [ok] cc-2046-bar-hard             bar     hard   n=11 verified (spec + render)
+  [ok] cc-2047-line-hard            line    hard   n=12 verified (spec + render)
+  [ok] cc-2048-pie-hard             pie     hard   n=10 verified (spec + render)
+  [ok] cc-2049-stacked-hard         stacked hard   n=8  verified (spec + render)
+  [ok] cc-2050-bar-easy             bar     easy   n=4  verified (spec + render)
+  [ok] cc-2051-line-easy            line    easy   n=4  verified (spec + render)
+  [ok] cc-2052-pie-easy             pie     easy   n=4  verified (spec + render)
+  [ok] cc-2053-stacked-easy         stacked easy   n=4  verified (spec + render)
+  [ok] cc-2054-bar-medium           bar     medium n=7  verified (spec + render)
+  [ok] cc-2055-line-medium          line    medium n=7  verified (spec + render)
+  [ok] cc-2056-pie-medium           pie     medium n=6  verified (spec + render)
+  [ok] cc-2057-stacked-medium       stacked medium n=6  verified (spec + render)
+  [ok] cc-2058-bar-hard             bar     hard   n=9  verified (spec + render)
+  [ok] cc-2059-line-hard            line    hard   n=9  verified (spec + render)
+  [ok] cc-2060-pie-hard             pie     hard   n=10 verified (spec + render)
+  [ok] cc-2061-stacked-hard         stacked hard   n=8  verified (spec + render)
+[2/6] evaluate baselines (oracle = key sanity check, random/prior = chance floor)
+  oracle             180 questions  accuracy 100.0%
+  random             180 questions  accuracy 25.6%
+  prior              180 questions  accuracy 23.3%
+[3/6] mutation testing
+  A answer mutants       bool:both_words                      expect rejected  36/ 36
+  A answer mutants       bool:caps_with_dot                   expect accepted  36/ 36
+  A answer mutants       bool:flipped                         expect rejected  36/ 36
+  A answer mutants       label:empty                          expect rejected 108/108
+  A answer mutants       label:hedge_all_options              expect rejected 108/108
+  A answer mutants       label:neighbour_label                expect rejected 108/108
+  A answer mutants       label:no_marker_sentence             expect accepted 108/108
+  A answer mutants       label:other_label                    expect rejected 108/108
+  A answer mutants       label:uppercase_variant              expect accepted 108/108
+  A answer mutants       label:verbose_sentence               expect accepted 108/108
+  A answer mutants       number:decimal_form                  expect accepted  36/ 36
+  A answer mutants       number:exact_tolerance_edge_minus    expect accepted  36/ 36
+  A answer mutants       number:exact_tolerance_edge_plus     expect accepted  36/ 36
+  A answer mutants       number:minus_tol_minus_1             expect rejected  36/ 36
+  A answer mutants       number:no_number                     expect rejected  36/ 36
+  A answer mutants       number:plus_tol_plus_1               expect rejected  36/ 36
+  A answer mutants       number:times_ten                     expect rejected  36/ 36
+  A answer mutants       number:with_unit_text                expect accepted  36/ 36
+  B renderer mutants     render:reverse_labels                expect rejected  36/ 36
+  B renderer mutants     render:sorted_values                 expect rejected  27/ 27
+  B renderer mutants     render:wrong_value                   expect rejected  27/ 27
+  C answer-key mutants   key:corrupted_bool                   expect rejected  36/ 36
+  C answer-key mutants   key:corrupted_label                  expect rejected 108/108
+  C answer-key mutants   key:corrupted_number                 expect rejected  36/ 36
+  MUTATION SCORE: 1422/1422 behaved as expected (100.0%)
+[4/6] export Harbor-style task folders (first 8)
+  exported 8 folders to harbor_tasks
+[5/6] build report + website data
+  wrote data/report.md and data/data.js
+[6/6] done in 7.4s. Open index.html to explore, or run:  python -m chartcheck evaluate --solver anthropic

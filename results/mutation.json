@@ -1,0 +1,175 @@
+{
+ "score": 1.0,
+ "total": 1422,
+ "as_expected": 1422,
+ "rows": [
+  {
+   "category": "A answer mutants",
+   "mutant": "bool:both_words",
+   "expected": "rejected",
+   "total": 36,
+   "as_expected": 36
+  },
+  {
+   "category": "A answer mutants",
+   "mutant": "bool:caps_with_dot",
+   "expected": "accepted",
+   "total": 36,
+   "as_expected": 36
+  },
+  {
+   "category": "A answer mutants",
+   "mutant": "bool:flipped",
+   "expected": "rejected",
+   "total": 36,
+   "as_expected": 36
+  },
+  {
+   "category": "A answer mutants",
+   "mutant": "label:empty",
+   "expected": "rejected",
+   "total": 108,
+   "as_expected": 108
+  },
+  {
+   "category": "A answer mutants",
+   "mutant": "label:hedge_all_options",
+   "expected": "rejected",
+   "total": 108,
+   "as_expected": 108
+  },
+  {
+   "category": "A answer mutants",
+   "mutant": "label:neighbour_label",
+   "expected": "rejected",
+   "total": 108,
+   "as_expected": 108
+  },
+  {
+   "category": "A answer mutants",
+   "mutant": "label:no_marker_sentence",
+   "expected": "accepted",
+   "total": 108,
+   "as_expected": 108
+  },
+  {
+   "category": "A answer mutants",
+   "mutant": "label:other_label",
+   "expected": "rejected",
+   "total": 108,
+   "as_expected": 108
+  },
+  {
+   "category": "A answer mutants",
+   "mutant": "label:uppercase_variant",
+   "expected": "accepted",
+   "total": 108,
+   "as_expected": 108
+  },
+  {
+   "category": "A answer mutants",
+   "mutant": "label:verbose_sentence",
+   "expected": "accepted",
+   "total": 108,
+   "as_expected": 108
+  },
+  {
+   "category": "A answer mutants",
+   "mutant": "number:decimal_form",
+   "expected": "accepted",
+   "total": 36,
+   "as_expected": 36
+  },
+  {
+   "category": "A answer mutants",
+   "mutant": "number:exact_tolerance_edge_minus",
+   "expected": "accepted",
+   "total": 36,
+   "as_expected": 36
+  },
+  {
+   "category": "A answer mutants",
+   "mutant": "number:exact_tolerance_edge_plus",
+   "expected": "accepted",
+   "total": 36,
+   "as_expected": 36
+  },
+  {
+   "category": "A answer mutants",
+   "mutant": "number:minus_tol_minus_1",
+   "expected": "rejected",
+   "total": 36,
+   "as_expected": 36
+  },
+  {
+   "category": "A answer mutants",
+   "mutant": "number:no_number",
+   "expected": "rejected",
+   "total": 36,
+   "as_expected": 36
+  },
+  {
+   "category": "A answer mutants",
+   "mutant": "number:plus_tol_plus_1",
+   "expected": "rejected",
+   "total": 36,
+   "as_expected": 36
+  },
+  {
+   "category": "A answer mutants",
+   "mutant": "number:times_ten",
+   "expected": "rejected",
+   "total": 36,
+   "as_expected": 36
+  },
+  {
+   "category": "A answer mutants",
+   "mutant": "number:with_unit_text",
+   "expected": "accepted",
+   "total": 36,
+   "as_expected": 36
+  },
+  {
+   "category": "B renderer mutants",
+   "mutant": "render:reverse_labels",
+   "expected": "rejected",
+   "total": 36,
+   "as_expected": 36
+  },
+  {
+   "category": "B renderer mutants",
+   "mutant": "render:sorted_values",
+   "expected": "rejected",
+   "total": 27,
+   "as_expected": 27
+  },
+  {
+   "category": "B renderer mutants",
+   "mutant": "render:wrong_value",
+   "expected": "rejected",
+   "total": 27,
+   "as_expected": 27
+  },
+  {
+   "category": "C answer-key mutants",
+   "mutant": "key:corrupted_bool",
+   "expected": "rejected",
+   "total": 36,
+   "as_expected": 36
+  },
+  {
+   "category": "C answer-key mutants",
+   "mutant": "key:corrupted_label",
+   "expected": "rejected",
+   "total": 108,
+   "as_expected": 108
+  },
+  {
+   "category": "C answer-key mutants",
+   "mutant": "key:corrupted_number",
+   "expected": "rejected",
+   "total": 36,
+   "as_expected": 36
+  }
+ ]
+}

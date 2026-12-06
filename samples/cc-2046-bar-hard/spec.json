@@ -1,0 +1,152 @@
+{
+ "id": "cc-2046-bar-hard",
+ "seed": 2046,
+ "chart_type": "bar",
+ "difficulty": "hard",
+ "domain": "overs",
+ "title": "Runs scored per over",
+ "unit": "runs",
+ "noun": "over",
+ "ordered": true,
+ "labels": [
+  "Over 1",
+  "Over 2",
+  "Over 3",
+  "Over 4",
+  "Over 5",
+  "Over 6",
+  "Over 7",
+  "Over 8",
+  "Over 9",
+  "Over 10",
+  "Over 11"
+ ],
+ "series": [
+  {
+   "name": "Runs scored per over",
+   "values": [
+    21,
+    8,
+    5,
+    4,
+    16,
+    23,
+    15,
+    10,
+    6,
+    18,
+    2
+   ]
+  }
+ ],
+ "axis": {
+  "min": 0,
+  "max": 25,
+  "step": 5,
+  "truncated": false
+ },
+ "knobs": {
+  "n": 11,
+  "truncated_axis": false,
+  "value_labels": false,
+  "similar_colors": true,
+  "gridlines": false,
+  "rotate_labels": true
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which over has the highest value?",
+   "answer": "Over 6",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4",
+    "Over 5",
+    "Over 6",
+    "Over 7",
+    "Over 8",
+    "Over 9",
+    "Over 10",
+    "Over 11"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which over has the lowest value?",
+   "answer": "Over 11",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4",
+    "Over 5",
+    "Over 6",
+    "Over 7",
+    "Over 8",
+    "Over 9",
+    "Over 10",
+    "Over 11"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "value",
+   "text": "What is the approximate value for Over 9? (in runs)",
+   "answer": 6,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 2,
+   "params": {
+    "label": "Over 9"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is Over 9 higher than Over 7? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Over 9",
+    "b": "Over 7"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "second",
+   "text": "Which over has the second-highest value?",
+   "answer": "Over 1",
+   "answer_type": "label",
+   "choices": [
+    "Over 1",
+    "Over 2",
+    "Over 3",
+    "Over 4",
+    "Over 5",
+    "Over 6",
+    "Over 7",
+    "Over 8",
+    "Over 9",
+    "Over 10",
+    "Over 11"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}

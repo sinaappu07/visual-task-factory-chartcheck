@@ -1,0 +1,157 @@
+{
+ "id": "cc-2034-bar-hard",
+ "seed": 2034,
+ "chart_type": "bar",
+ "difficulty": "hard",
+ "domain": "rain",
+ "title": "Monthly rainfall",
+ "unit": "mm",
+ "noun": "month",
+ "ordered": true,
+ "labels": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov",
+  "Dec"
+ ],
+ "series": [
+  {
+   "name": "Monthly rainfall",
+   "values": [
+    199,
+    93,
+    193,
+    40,
+    288,
+    314,
+    203,
+    8,
+    165,
+    76,
+    71,
+    106
+   ]
+  }
+ ],
+ "axis": {
+  "min": 5,
+  "max": 360,
+  "step": 20,
+  "truncated": true
+ },
+ "knobs": {
+  "n": 12,
+  "truncated_axis": true,
+  "value_labels": false,
+  "similar_colors": true,
+  "gridlines": false,
+  "rotate_labels": true
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which month has the highest value?",
+   "answer": "Jun",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which month has the lowest value?",
+   "answer": "Aug",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "value",
+   "text": "What is the approximate value for Jun? (in mm)",
+   "answer": 314,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 19,
+   "params": {
+    "label": "Jun"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is Apr higher than Aug? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Apr",
+    "b": "Aug"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "second",
+   "text": "Which month has the second-highest value?",
+   "answer": "May",
+   "answer_type": "label",
+   "choices": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}

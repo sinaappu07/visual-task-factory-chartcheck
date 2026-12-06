@@ -1,0 +1,80 @@
+[
+ {
+  "id": "q1",
+  "type": "total_max",
+  "answer": "May",
+  "answer_type": "label",
+  "choices": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q2",
+  "type": "total_min",
+  "answer": "Apr",
+  "answer_type": "label",
+  "choices": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q3",
+  "type": "segment_max",
+  "answer": "West",
+  "answer_type": "label",
+  "choices": [
+   "North",
+   "South",
+   "West"
+  ],
+  "tolerance": null,
+  "params": {
+   "cat": "Aug"
+  }
+ },
+ {
+  "id": "q4",
+  "type": "segment_value",
+  "answer": 42,
+  "answer_type": "number",
+  "choices": null,
+  "tolerance": 9,
+  "params": {
+   "cat": "Mar",
+   "series": "North"
+  }
+ },
+ {
+  "id": "q5",
+  "type": "total_compare",
+  "answer": "no",
+  "answer_type": "bool",
+  "choices": [
+   "yes",
+   "no"
+  ],
+  "tolerance": null,
+  "params": {
+   "a": "Feb",
+   "b": "Aug"
+  }
+ }
+]

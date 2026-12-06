@@ -1,0 +1,80 @@
+[
+ {
+  "id": "q1",
+  "type": "total_max",
+  "answer": "Pediatrics",
+  "answer_type": "label",
+  "choices": [
+   "Pediatrics",
+   "Dermatology",
+   "Radiology",
+   "Urology",
+   "Orthopedics",
+   "Cardiology",
+   "Gynecology",
+   "ENT"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q2",
+  "type": "total_min",
+  "answer": "Radiology",
+  "answer_type": "label",
+  "choices": [
+   "Pediatrics",
+   "Dermatology",
+   "Radiology",
+   "Urology",
+   "Orthopedics",
+   "Cardiology",
+   "Gynecology",
+   "ENT"
+  ],
+  "tolerance": null,
+  "params": {}
+ },
+ {
+  "id": "q3",
+  "type": "segment_max",
+  "answer": "2026",
+  "answer_type": "label",
+  "choices": [
+   "2024",
+   "2025",
+   "2026"
+  ],
+  "tolerance": null,
+  "params": {
+   "cat": "Urology"
+  }
+ },
+ {
+  "id": "q4",
+  "type": "segment_value",
+  "answer": 34,
+  "answer_type": "number",
+  "choices": null,
+  "tolerance": 7,
+  "params": {
+   "cat": "Radiology",
+   "series": "2026"
+  }
+ },
+ {
+  "id": "q5",
+  "type": "total_compare",
+  "answer": "yes",
+  "answer_type": "bool",
+  "choices": [
+   "yes",
+   "no"
+  ],
+  "tolerance": null,
+  "params": {
+   "a": "Orthopedics",
+   "b": "Urology"
+  }
+ }
+]

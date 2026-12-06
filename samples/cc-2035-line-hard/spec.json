@@ -1,0 +1,151 @@
+{
+ "id": "cc-2035-line-hard",
+ "seed": 2035,
+ "chart_type": "line",
+ "difficulty": "hard",
+ "domain": "downloads",
+ "title": "Weekly app downloads",
+ "unit": "thousand",
+ "noun": "week",
+ "ordered": true,
+ "labels": [
+  "Wk 1",
+  "Wk 2",
+  "Wk 3",
+  "Wk 4",
+  "Wk 5",
+  "Wk 6",
+  "Wk 7",
+  "Wk 8",
+  "Wk 9",
+  "Wk 10",
+  "Wk 11"
+ ],
+ "series": [
+  {
+   "name": "Weekly app downloads",
+   "values": [
+    72,
+    30,
+    57,
+    69,
+    46,
+    71,
+    35,
+    83,
+    44,
+    75,
+    68
+   ]
+  }
+ ],
+ "axis": {
+  "min": 20,
+  "max": 100,
+  "step": 10,
+  "truncated": true
+ },
+ "knobs": {
+  "n": 11,
+  "truncated_axis": true,
+  "value_labels": false,
+  "similar_colors": true,
+  "gridlines": false,
+  "rotate_labels": true
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "max",
+   "text": "Which week has the highest value?",
+   "answer": "Wk 8",
+   "answer_type": "label",
+   "choices": [
+    "Wk 1",
+    "Wk 2",
+    "Wk 3",
+    "Wk 4",
+    "Wk 5",
+    "Wk 6",
+    "Wk 7",
+    "Wk 8",
+    "Wk 9",
+    "Wk 10",
+    "Wk 11"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q2",
+   "type": "min",
+   "text": "Which week has the lowest value?",
+   "answer": "Wk 2",
+   "answer_type": "label",
+   "choices": [
+    "Wk 1",
+    "Wk 2",
+    "Wk 3",
+    "Wk 4",
+    "Wk 5",
+    "Wk 6",
+    "Wk 7",
+    "Wk 8",
+    "Wk 9",
+    "Wk 10",
+    "Wk 11"
+   ],
+   "tolerance": null,
+   "params": {}
+  },
+  {
+   "id": "q3",
+   "type": "value",
+   "text": "What is the approximate value for Wk 5? (in thousand)",
+   "answer": 46,
+   "answer_type": "number",
+   "choices": null,
+   "tolerance": 5,
+   "params": {
+    "label": "Wk 5"
+   }
+  },
+  {
+   "id": "q4",
+   "type": "compare",
+   "text": "Is Wk 5 higher than Wk 11? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "bool",
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "tolerance": null,
+   "params": {
+    "a": "Wk 5",
+    "b": "Wk 11"
+   }
+  },
+  {
+   "id": "q5",
+   "type": "trend",
+   "text": "Between which two consecutive weeks is the biggest increase? Answer like 'A to B'.",
+   "answer": "Wk 7 to Wk 8",
+   "answer_type": "label",
+   "choices": [
+    "Wk 1 to Wk 2",
+    "Wk 2 to Wk 3",
+    "Wk 3 to Wk 4",
+    "Wk 4 to Wk 5",
+    "Wk 5 to Wk 6",
+    "Wk 6 to Wk 7",
+    "Wk 7 to Wk 8",
+    "Wk 8 to Wk 9",
+    "Wk 9 to Wk 10",
+    "Wk 10 to Wk 11"
+   ],
+   "tolerance": null,
+   "params": {}
+  }
+ ]
+}
